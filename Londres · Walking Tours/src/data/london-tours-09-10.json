@@ -1,0 +1,168 @@
+{
+  "group_id": "london-tours-09-10",
+  "tours": [
+    {
+      "id": "london-09-chelsea-stamford-bridge",
+      "order": 9,
+      "title": "Stamford Bridge e King’s Road",
+      "date": "2027-01-22",
+      "day": "Sexta-feira",
+      "period": "Tarde, após as aulas",
+      "status": "proposta_pendente",
+      "start": "Stamford Bridge Tours & Museum",
+      "destination": "King’s Road / Sloane Square",
+      "distance_km": "2–3",
+      "duration_minutes": "150–180",
+      "intro": "Chelsea FC foi fundado em 1905 e joga em Stamford Bridge, no oeste de Londres. O tour oficial conecta os bastidores do estádio à história do clube; King’s Road acrescenta outra camada cultural, ligada à moda e às mudanças da juventude londrina nos anos 1960. O passeio pelo estádio depende do calendário de partidas e eventos.",
+      "stops": [
+        {
+          "id": "stamford-bridge",
+          "name": "Stamford Bridge Stadium Tour and Museum",
+          "coordinates": {
+            "latitude": 51.4817,
+            "longitude": -0.191,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.4817%2C-0.191",
+          "address": "Fulham Road, London SW6 1HS",
+          "duration_minutes": "60–75 min",
+          "cost": {
+            "amount": 34,
+            "currency": "GBP",
+            "kind": "ticket_estimate",
+            "note": "£34 pré-reserva / £38 walk-up segundo tarifa atual publicada; confirmar tarifa e horário para janeiro de 2027.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Faça check-in na entrada Tours & Museum indicada na confirmação; chegue no horário reservado.",
+          "look_closer": "Observe como o percurso separa jogadores, imprensa e público: túnel, vestiários e áreas de campo.",
+          "historical_context": "Chelsea FC foi fundado em 1905 e joga em Stamford Bridge; o tour inclui museu conforme oferta atual.",
+          "audio_narration": "Stamford Bridge é a casa do Chelsea desde a fundação do clube em 1905. O estádio atravessou mudanças profundas no futebol: de estruturas mais simples a circuitos organizados para público, imprensa e jogadores. Durante o tour, observe como o caminho dos atletas é separado do público. Túnel, vestiários e área do campo revelam a coreografia de uma partida: preparação, entrada, imprensa e espetáculo. No museu, repare não apenas nos troféus, mas também em uniformes e relatos; são objetos que ajudam torcedores a carregar a identidade do clube para além do estádio.",
+          "sources": [
+            "https://tours.chelseafc.com/booking/pricing.htm"
+          ]
+        },
+        {
+          "id": "kings-road",
+          "name": "King’s Road",
+          "coordinates": {
+            "latitude": 51.4858,
+            "longitude": -0.1755,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.4858%2C-0.1755",
+          "address": "King’s Road, London SW3",
+          "duration_minutes": "30–45 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Saia do estádio e siga para leste pela Fulham Road; use as travessias sinalizadas e siga a rota pedonal indicada para King’s Road.",
+          "look_closer": "Observe lojas independentes e marcas maiores lado a lado, além de mudanças nas fachadas comerciais.",
+          "historical_context": "King’s Road foi associada à moda e à cultura jovem de Londres, especialmente às cenas de boutiques e design dos anos 1960.",
+          "audio_narration": "King’s Road tem uma identidade ligada à moda e à cultura jovem, especialmente à cena londrina dos anos 1960. Boutiques, designers e novas formas de vestir desafiaram a formalidade do pós-guerra. Essa história contrasta com o estádio: em poucas quadras, saímos de uma instituição esportiva global para uma rua associada a experimentação e consumo. Futebol e moda também criam pertencimento e códigos visuais. Observe como lojas independentes convivem com marcas maiores. A história de uma rua é uma negociação contínua entre memória, comércio e novos usos.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "london-10-battersea",
+      "order": 10,
+      "title": "Battersea Power Station e Battersea Park",
+      "date": "2027-01-23",
+      "day": "Sábado",
+      "period": "Manhã e tarde",
+      "status": "proposta_pendente",
+      "start": "Battersea Power Station",
+      "destination": "Battersea Park",
+      "distance_km": "2–3",
+      "duration_minutes": "150–240",
+      "intro": "Battersea Power Station foi construída a partir da década de 1930, gerou energia para Londres e operou até o início dos anos 1980. Depois de décadas de incerteza, tornou-se ícone industrial e passou por regeneração urbana. Este passeio combina infraestrutura, cultura popular, reutilização adaptativa e espaço verde junto ao Tâmisa.",
+      "stops": [
+        {
+          "id": "power-station",
+          "name": "Battersea Power Station — exterior e Turbine Hall",
+          "coordinates": {
+            "latitude": 51.4794,
+            "longitude": -0.1426,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.4794%2C-0.1426",
+          "address": "Circus Road West, London SW11 8DD",
+          "duration_minutes": "30–45 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Da estação Battersea Power Station, siga as placas para o edifício e os espaços públicos; confirme acesso local.",
+          "look_closer": "Observe as chaminés e a escala industrial em relação às novas lojas e espaços públicos.",
+          "historical_context": "Usina construída a partir dos anos 1930, operou até o início dos anos 1980; no auge gerou aproximadamente um quinto da eletricidade londrina, segundo material da atração.",
+          "audio_narration": "A silhueta da Battersea Power Station é conhecida por capas de álbuns e imagens populares, mas antes de virar ícone visual era infraestrutura. Construída a partir da década de 1930, funcionou até o início dos anos 1980 e, no auge, fornecia aproximadamente um quinto da eletricidade de Londres. Pense na escala: a usina ajudava a manter casas, transportes e negócios funcionando. Hoje comércio e lazer ocupam espaços antes dedicados à energia. Quando uma fábrica deixa de produzir, o que preserva sua importância: arquitetura, memória do trabalho ou novo uso?",
+          "sources": [
+            "https://thechimneylift.co.uk/"
+          ]
+        },
+        {
+          "id": "chimney-lift",
+          "name": "The Chimney Lift / Lift 109",
+          "coordinates": {
+            "latitude": 51.4797,
+            "longitude": -0.144,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.4797%2C-0.144",
+          "address": "Battersea Power Station, London SW11",
+          "duration_minutes": "45–60 min",
+          "cost": {
+            "amount": 24,
+            "currency": "GBP",
+            "kind": "ticket_estimate",
+            "note": "Página oficial indicou preços online a partir de £16 e preço padrão £24; variar por data/disponibilidade. Confirmar no calendário.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga a sinalização interna do edifício para The Chimney Lift e chegue ao horário reservado.",
+          "look_closer": "Na plataforma, procure Tâmisa, parques, edifícios altos e diferenças entre áreas residenciais e comerciais.",
+          "historical_context": "A experiência conduz até cerca de 109 m; transforma uma chaminé industrial em mirante e espaço interpretativo.",
+          "audio_narration": "O Chimney Lift transforma um elemento funcional — a chaminé — em ponto de observação. A experiência começa com conteúdo sobre a história da usina e sobe a cerca de 109 metros. Durante décadas, a chaminé simbolizou energia enviada à cidade; agora oferece uma vista sobre a cidade que a infraestrutura ajudou a sustentar. Lá em cima, procure o Tâmisa, parques e as diferenças entre áreas residenciais e comerciais. A vista ajuda a perceber Londres como rede de bairros, não apenas cartões-postais separados.",
+          "sources": [
+            "https://thechimneylift.co.uk/tickets/"
+          ]
+        },
+        {
+          "id": "battersea-park",
+          "name": "Thames Path e Battersea Park",
+          "coordinates": {
+            "latitude": 51.4806,
+            "longitude": -0.1595,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.4806%2C-0.1595",
+          "address": "Battersea Park, London SW11",
+          "duration_minutes": "45–60 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga para oeste pelo passeio ribeirinho/Thames Path em direção à Chelsea Bridge; atravesse nas passagens sinalizadas e siga placas para o parque. Se houver fechamento, use rota pedonal alternativa no Google Maps.",
+          "look_closer": "Compare a infraestrutura industrial da usina com os caminhos de lazer do parque e a margem do rio.",
+          "historical_context": "As margens do Tâmisa alternaram usos portuários, industriais, residenciais e recreativos conforme a economia urbana mudou.",
+          "audio_narration": "A caminhada ao parque revela a transformação do entorno em escala maior. A usina ocupa um antigo terreno industrial; o parque oferece espaço público de descanso. A proximidade entre ambos mostra como a margem do Tâmisa alterna produção, moradia, transporte e lazer. O rio foi rota comercial, fronteira e fonte de energia; hoje também é lugar de caminhada e contemplação. Termine comparando: a fábrica organiza espaço em torno da produção; o parque, em torno do tempo livre. Como a cidade reutiliza lugares que antes trabalhavam para ela?",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

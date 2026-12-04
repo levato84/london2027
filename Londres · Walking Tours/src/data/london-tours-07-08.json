@@ -1,0 +1,250 @@
+{
+  "group_id": "london-tours-07-08",
+  "tours": [
+    {
+      "id": "london-07-british-museum",
+      "order": 7,
+      "title": "British Museum: objetos, poder e proveniência",
+      "date": "2027-01-20",
+      "day": "Quarta-feira",
+      "period": "Tarde, após as aulas",
+      "status": "proposta_pendente",
+      "start": "Entrada Great Russell Street / Great Court",
+      "destination": "Lewis Chessmen, Room 40",
+      "distance_km": "Percurso interno",
+      "duration_minutes": "150–180",
+      "intro": "Em vez de tentar ver tudo, este percurso acompanha quatro conjuntos e pergunta como objetos foram feitos, usados, escavados e incorporados a uma coleção nacional. O museu permite apreciar arte e conhecimento, mas também convida a discutir proveniência, império, aquisição e restituição. Salas e acessos podem mudar: confirme mapa e disponibilidade no dia.",
+      "stops": [
+        {
+          "id": "great-court",
+          "name": "Great Court",
+          "coordinates": {
+            "latitude": 51.5194,
+            "longitude": -0.1269,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5194%2C-0.1269",
+          "address": "Great Russell Street, London WC1B 3DG",
+          "duration_minutes": "10–15 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Entre pela entrada principal de Great Russell Street e siga ao espaço central coberto.",
+          "look_closer": "Olhe para o teto de vidro e o espaço como uma praça interior.",
+          "historical_context": "A arquitetura organiza a circulação antes das galerias; o edifício e a coleção têm histórias de expansão e aquisição.",
+          "audio_narration": "Começamos no Great Court, uma praça interior sob um teto de vidro. O museu não é apenas uma coleção de salas: a arquitetura organiza a circulação e cria um espaço comum antes de nos conduzir a épocas e lugares distintos. Mantenha uma pergunta durante a visita: quem escolhe quais objetos entram numa coleção nacional, e quem decide como são interpretados? Muitos objetos chegaram por escavações, compras, doações e também em contextos imperiais. É possível apreciar arte e, ao mesmo tempo, perguntar pela história da posse.",
+          "sources": [
+            "https://www.britishmuseum.org/visit/object-trails/one-hour-museum"
+          ]
+        },
+        {
+          "id": "rosetta",
+          "name": "Pedra de Roseta — Room 4",
+          "coordinates": {
+            "latitude": 51.5194,
+            "longitude": -0.1269,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5194%2C-0.1269",
+          "address": "British Museum, Room 4",
+          "duration_minutes": "20–25 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga a sinalização interna para Egyptian Sculpture, Room 4; consulte o mapa do museu no dia.",
+          "look_closer": "Observe os três sistemas de escrita e o desgaste irregular da pedra.",
+          "historical_context": "Inscrição de 196 a.C. em hieróglifos, demótico e grego; comparação ajudou na decifração dos hieróglifos.",
+          "audio_narration": "A Pedra de Roseta é famosa porque traz o mesmo decreto em três escritas: hieróglifos, demótico e grego antigo. Como estudiosos liam grego, a comparação ajudou a decifrar os hieróglifos; o trabalho de Champollion culminou em 1822. Mas não é apenas uma chave linguística: é um decreto político de 196 a.C., produzido sob os Ptolomeus, uma dinastia de origem grega que governava o Egito. A mesma mensagem precisava ser reconhecida por públicos diferentes. Repare na superfície quebrada: a fama pode transformar objetos em ícones, mas olhar de perto devolve matéria e desgaste.",
+          "sources": [
+            "https://www.britishmuseum.org/visit/object-trails/one-hour-museum"
+          ]
+        },
+        {
+          "id": "parthenon",
+          "name": "Esculturas do Partenon",
+          "coordinates": {
+            "latitude": 51.5194,
+            "longitude": -0.1269,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5194%2C-0.1269",
+          "address": "British Museum galleries; verify room on current museum map",
+          "duration_minutes": "25–30 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Use a sinalização para as galerias gregas e a sala indicada para as esculturas do Partenon; confirme numeração no mapa atualizado.",
+          "look_closer": "Observe escala, fragmentos e como as esculturas se relacionam com a arquitetura do templo.",
+          "historical_context": "As esculturas faziam parte do Partenon, construído na Acrópole de Atenas no século V a.C. Sua remoção por Lord Elgin e aquisição pelo museu são objeto de debate sobre restituição.",
+          "audio_narration": "As esculturas pertenciam ao Partenon, construído na Acrópole de Atenas no século V a.C. Não eram peças isoladas: faziam parte do templo dedicado à deusa Atena e devem ser imaginadas em relação à cidade e aos rituais. Parte foi removida por Lord Elgin no início do século XIX e adquirida pelo British Museum; a Grécia reivindica seu retorno. É possível reconhecer a qualidade artística e também discutir como chegaram aqui. O que muda quando uma obra é retirada de seu edifício e de seu lugar de origem?",
+          "sources": [
+            "https://www.britishmuseum.org/visit/object-trails/one-hour-museum"
+          ]
+        },
+        {
+          "id": "sutton-hoo",
+          "name": "Sutton Hoo — Room 41",
+          "coordinates": {
+            "latitude": 51.5194,
+            "longitude": -0.1269,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5194%2C-0.1269",
+          "address": "British Museum, Room 41",
+          "duration_minutes": "20–25 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga as placas para Room 41 — Sutton Hoo and Europe, AD 300–1100; confirme a localização no mapa interno.",
+          "look_closer": "Observe o capacete e os objetos como evidências arqueológicas, não apenas tesouros.",
+          "historical_context": "Achado funerário em Suffolk, escavado em 1939, associado a pessoa de alto status do início da Idade Média, provavelmente século VII.",
+          "audio_narration": "O conjunto de Sutton Hoo foi descoberto em Suffolk em 1939. A escavação revelou um enterro em navio ligado a uma pessoa de alto status do início da Idade Média, provavelmente do século VII. O corpo havia desaparecido, mas objetos e vestígios do navio permaneceram. O capacete é famoso, mas o conjunto também revela metalurgia, redes de troca e hierarquias sociais. Não havia texto dizendo quem foi enterrado; arqueólogos interpretaram objetos, posição e materiais. Cada peça é evidência, mas nenhuma conta sozinha a história completa.",
+          "sources": [
+            "https://www.britishmuseum.org/visit/object-trails/one-hour-museum"
+          ]
+        },
+        {
+          "id": "lewis-chessmen",
+          "name": "Lewis Chessmen — Room 40",
+          "coordinates": {
+            "latitude": 51.5194,
+            "longitude": -0.1269,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5194%2C-0.1269",
+          "address": "British Museum, Room 40",
+          "duration_minutes": "20–25 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga as placas para Room 40 — Medieval Europe; confirme disponibilidade no mapa do museu.",
+          "look_closer": "Compare as expressões das figuras; algumas sentinelas mordem os escudos.",
+          "historical_context": "Peças de xadrez do século XII, encontradas em 1831 na ilha de Lewis; muitas esculpidas em marfim de morsa.",
+          "audio_narration": "Os Lewis Chessmen são peças do século XII encontradas em 1831 na ilha de Lewis, nas Hébridas Exteriores. Muitas foram esculpidas em marfim de morsa. O material aponta para redes de comércio do Atlântico Norte, enquanto as formas ligam o jogo a tradições nórdicas e europeias. O xadrez também representa hierarquia e poder. Repare nas expressões: bispos, reis, rainhas e sentinelas parecem personagens teatrais; algumas sentinelas mordem os escudos. Qual figura parece mais preocupada, e o que seu rosto sugere sobre o papel dela?",
+          "sources": [
+            "https://www.britishmuseum.org/visit/object-trails/one-hour-museum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "london-08-temple-fleet-street",
+      "order": 8,
+      "title": "Temple, Inns of Court e Fleet Street",
+      "date": "2027-01-21",
+      "day": "Quinta-feira",
+      "period": "Tarde, após as aulas",
+      "status": "proposta_pendente",
+      "start": "Temple Church",
+      "destination": "Fleet Street",
+      "distance_km": "1.5–2",
+      "duration_minutes": "120–150",
+      "intro": "Temple conecta a história medieval dos Cavaleiros Templários à vida jurídica contemporânea dos Inns of Court. A Temple Church foi construída no século XII; as instituições ao redor continuam ligadas à formação de barristers. Fleet Street, por sua vez, ficou conhecida como centro da imprensa britânica. O percurso é de observação externa onde necessário; acessos internos são sujeitos a horário e portões.",
+      "stops": [
+        {
+          "id": "temple-church",
+          "name": "Temple Church",
+          "coordinates": {
+            "latitude": 51.5138,
+            "longitude": -0.1112,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5138%2C-0.1112",
+          "address": "Temple, London EC4Y 7BB",
+          "duration_minutes": "25–40 min",
+          "cost": {
+            "amount": 5,
+            "currency": "GBP",
+            "kind": "ticket_estimate",
+            "note": "£5 adulto / £3 concessão conforme tarifa publicada anteriormente; confirmar abertura, valor e disponibilidade.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Da estação Temple, siga para norte pela Temple Place, vire em direção a Inner Temple Lane e siga as placas para a igreja.",
+          "look_closer": "Observe a nave circular (Round) e a transição para o coro retangular, se a igreja estiver aberta.",
+          "historical_context": "Construída pelos Cavaleiros Templários; Round consagrada em 1185, coro em 1240, segundo registros patrimoniais.",
+          "audio_narration": "A Temple Church foi construída pelos Cavaleiros Templários, ordem religiosa e militar ligada ao contexto das Cruzadas. A parte circular, chamada Round, foi consagrada em 1185 e inspirada na Igreja do Santo Sepulcro de Jerusalém. Recriar uma forma associada à cidade sagrada em Londres era uma afirmação de fé e conexão. A igreja tem duas partes principais: a nave circular e o coro retangular, consagrado em 1240. O edifício liga peregrinação, religião, política e direito. Observe túmulos e monumentos, se estiver aberta: o espaço também revela quem tinha prestígio na sociedade medieval.",
+          "sources": [
+            "https://www.templechurch.com/contact-and-find-us/opening-times-and-charges",
+            "https://historicengland.org.uk/listing/the-list/list-entry/1064646"
+          ]
+        },
+        {
+          "id": "inner-temple",
+          "name": "Inner Temple e jardins (acesso sujeito a portões)",
+          "coordinates": {
+            "latitude": 51.5128,
+            "longitude": -0.11,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5128%2C-0.11",
+          "address": "Inner Temple, London EC4Y",
+          "duration_minutes": "15–25 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Da igreja, caminhe para sul pela Inner Temple Lane; siga somente áreas abertas ao público e sinalização local.",
+          "look_closer": "Se jardins estiverem acessíveis, note o contraste entre verde tranquilo e vias centrais.",
+          "historical_context": "Inner Temple é um dos Inns of Court, instituições ligadas à formação e vida profissional dos barristers ingleses.",
+          "audio_narration": "Os Inns of Court são instituições ligadas à formação e vida profissional dos barristers. Inner Temple e Middle Temple ocupam parte desta área. A presença de juristas consolidou-se após mudanças de propriedade e uso ligadas à supressão dos Templários. A região não é um museu: continua institucionalmente ativa, então portões podem estar fechados e certas áreas não são públicas. Se os jardins estiverem acessíveis, note como o verde cria uma pausa entre Fleet Street e o Tâmisa. O direito também depende de instituições, educação, rituais e lugares.",
+          "sources": []
+        },
+        {
+          "id": "fleet-street",
+          "name": "Fleet Street e Inner Temple Gatehouse",
+          "coordinates": {
+            "latitude": 51.5144,
+            "longitude": -0.1088,
+            "source": "Google Maps search pin; reference point, verify entrance onsite"
+          },
+          "google_maps_pin": "https://www.google.com/maps/search/?api=1&query=51.5144%2C-0.1088",
+          "address": "Fleet Street, London EC4Y",
+          "duration_minutes": "20–30 min",
+          "cost": {
+            "amount": 0,
+            "currency": "GBP",
+            "kind": "free",
+            "note": "Sem ingresso previsto; confirmar condições no dia.",
+            "paid": false,
+            "status": "pendente"
+          },
+          "directions_from_previous": "Siga para norte pela Inner Temple Lane até Fleet Street; vire à direita e observe o gatehouse do passeio público.",
+          "look_closer": "Observe o portão entre a rua comercial e o espaço institucional dos Inns.",
+          "historical_context": "Fleet Street tornou-se metonímia do jornalismo britânico devido às redações e gráficas que ocuparam a área por séculos.",
+          "audio_narration": "Fleet Street ficou famosa como centro da imprensa britânica. Jornais e gráficas ocuparam a rua e seus arredores por séculos; muitas redações mudaram-se, mas o nome ainda funciona como sinônimo de jornalismo. O Inner Temple Gatehouse marca a passagem entre a rua pública e o mundo institucional dos Inns. De um lado, circulação de notícias; do outro, uma comunidade jurídica com tradições próprias. Como uma rua pode continuar sinônimo de uma profissão mesmo depois que muitas empresas se foram?",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
