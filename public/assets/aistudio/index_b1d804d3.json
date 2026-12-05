@@ -1,0 +1,145 @@
+{
+  "title": "London walking tours",
+  "currency": "GBP",
+  "file_count": 10,
+  "groups": [
+    {
+      "id": "london-tours-01-03",
+      "first_order": 1,
+      "last_order": 3,
+      "markdown": "london-tours-01-03.md",
+      "json": "london-tours-01-03.json",
+      "tour_ids": [
+        "london-01-east-end",
+        "london-02-arsenal-islington",
+        "london-03-city-rome-fire"
+      ]
+    },
+    {
+      "id": "london-tours-04-06",
+      "first_order": 4,
+      "last_order": 6,
+      "markdown": "london-tours-04-06.md",
+      "json": "london-tours-04-06.json",
+      "tour_ids": [
+        "london-04-baker-marylebone",
+        "london-05-greenwich",
+        "london-06-barts-charterhouse"
+      ]
+    },
+    {
+      "id": "london-tours-07-08",
+      "first_order": 7,
+      "last_order": 8,
+      "markdown": "london-tours-07-08.md",
+      "json": "london-tours-07-08.json",
+      "tour_ids": [
+        "london-07-british-museum",
+        "london-08-temple-fleet-street"
+      ]
+    },
+    {
+      "id": "london-tours-09-10",
+      "first_order": 9,
+      "last_order": 10,
+      "markdown": "london-tours-09-10.md",
+      "json": "london-tours-09-10.json",
+      "tour_ids": [
+        "london-09-chelsea-stamford-bridge",
+        "london-10-battersea"
+      ]
+    }
+  ],
+  "tours": [
+    {
+      "id": "london-01-east-end",
+      "order": 1,
+      "title": "East End: Spitalfields, Brick Lane e Whitechapel",
+      "date": "2027-01-11",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-01-03.md",
+      "group_json": "london-tours-01-03.json"
+    },
+    {
+      "id": "london-02-arsenal-islington",
+      "order": 2,
+      "title": "Arsenal, Highbury e Islington",
+      "date": "2027-01-12",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-01-03.md",
+      "group_json": "london-tours-01-03.json"
+    },
+    {
+      "id": "london-03-city-rome-fire",
+      "order": 3,
+      "title": "City of London: romanos, comércio e o Grande Incêndio",
+      "date": "2027-01-13",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-01-03.md",
+      "group_json": "london-tours-01-03.json"
+    },
+    {
+      "id": "london-04-baker-marylebone",
+      "order": 4,
+      "title": "Baker Street e Marylebone: Sherlock, metrô e cidade literária",
+      "date": "2027-01-14",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-04-06.md",
+      "group_json": "london-tours-04-06.json"
+    },
+    {
+      "id": "london-05-greenwich",
+      "order": 5,
+      "title": "Greenwich: navegação, tempo e rio",
+      "date": "2027-01-18",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-04-06.md",
+      "group_json": "london-tours-04-06.json"
+    },
+    {
+      "id": "london-06-barts-charterhouse",
+      "order": 6,
+      "title": "Barts, Charterhouse e Smithfield",
+      "date": "2027-01-19",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-04-06.md",
+      "group_json": "london-tours-04-06.json"
+    },
+    {
+      "id": "london-07-british-museum",
+      "order": 7,
+      "title": "British Museum: objetos, poder e proveniência",
+      "date": "2027-01-20",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-07-08.md",
+      "group_json": "london-tours-07-08.json"
+    },
+    {
+      "id": "london-08-temple-fleet-street",
+      "order": 8,
+      "title": "Temple, Inns of Court e Fleet Street",
+      "date": "2027-01-21",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-07-08.md",
+      "group_json": "london-tours-07-08.json"
+    },
+    {
+      "id": "london-09-chelsea-stamford-bridge",
+      "order": 9,
+      "title": "Stamford Bridge e King’s Road",
+      "date": "2027-01-22",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-09-10.md",
+      "group_json": "london-tours-09-10.json"
+    },
+    {
+      "id": "london-10-battersea",
+      "order": 10,
+      "title": "Battersea Power Station e Battersea Park",
+      "date": "2027-01-23",
+      "status": "proposta_pendente",
+      "group_markdown": "london-tours-09-10.md",
+      "group_json": "london-tours-09-10.json"
+    }
+  ]
+}

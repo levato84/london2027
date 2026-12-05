@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+:root {
+  --cream-paper: #F5EEDC;
+  --cream-card: #FAF6EA;
+  --cream-deep: #EAE0C8;
+  --petrol-blue: #183E47;
+  --petrol-ink: #122F36;
+  --petrol-soft: #365B64;
+  --burnt-red: #B53D3E;
+  --burnt-red-dark: #8E2C2D;
+  --sky-blue: #A8C7D0;
+  --soft-yellow: #F2C84B;
+  --sage-green: #DCE4D0;
+  --sage-deep: #5C7250;
+  --line-soft: rgba(24, 62, 71, 0.18);
+  --line-strong: rgba(24, 62, 71, 0.34);
+  --font-display: "Bebas Neue", Impact, sans-serif;
+  --font-serif: "Bebas Neue", Impact, sans-serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--cream-paper);
+    background-image: radial-gradient(rgba(24, 62, 71, 0.05) 0.75px, transparent 0.75px);
+    background-size: 8px 8px;
+    color: var(--petrol-ink);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  .font-display,
+  .font-editorial {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    line-height: 1.04;
+  }
+
+  h3,
+  h4 {
+    font-family: var(--font-sans);
+  }
+
+  .font-subhead {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    font: inherit;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid var(--soft-yellow);
+    outline-offset: 3px;
+  }
+}
+
+.stamp-border {
+  position: relative;
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--petrol-blue);
+  box-shadow: 6px 6px 0 rgba(24, 62, 71, 0.1);
+}
+
+.stamp-perforated {
+  position: relative;
+  background: var(--cream-card);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 2px 0 rgba(24, 62, 71, 0.08);
+}
+
+.stamp-perforated::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 6px 6px, transparent 3.2px, rgba(24, 62, 71, 0.22) 3.4px, transparent 3.8px);
+  background-size: 12px 12px;
+  opacity: 0.32;
+  mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+  mask-composite: exclude;
+  -webkit-mask-composite: xor;
+}
+
+.notebook-card {
+  background: var(--cream-card);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  box-shadow: 3px 4px 0 rgba(24, 62, 71, 0.07);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* OpenStreetMap / Leaflet vintage travel notebook integration */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #EAE0C8;
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: var(--cream-card);
+  color: var(--petrol-ink);
+  border: 1.5px solid var(--petrol-blue);
+  border-radius: 10px;
+  box-shadow: 3px 4px 0 rgba(24, 62, 71, 0.16);
+}
+
+.leaflet-popup-tip {
+  background-color: var(--cream-card);
+  border: 1px solid var(--petrol-blue);
+}
+
+.vintage-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.vintage-map-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  border: 2px solid #183E47;
+  background-color: #FAF6EA;
+  color: #183E47;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 3px 8px rgba(18, 47, 54, 0.28);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.vintage-map-pin:hover {
+  transform: scale(1.12);
+  background-color: #F2C84B;
+}
+
+.vintage-map-pin.is-complete {
+  background-color: #DCE4D0;
+  color: #122F36;
+  border-color: #5C7250;
+}
+
+.vintage-map-pin.is-selected {
+  width: 38px;
+  height: 38px;
+  background-color: #B53D3E;
+  color: #FFFFFF;
+  border-color: #183E47;
+  font-size: 14px;
+  box-shadow: 0 0 0 4px rgba(242, 200, 75, 0.55), 0 4px 12px rgba(18, 47, 54, 0.35);
+}
+
+.vintage-city-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 2px solid #183E47;
+  background-color: #B53D3E;
+  color: #FAF6EA;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 3px 8px rgba(18, 47, 54, 0.3);
+}
+

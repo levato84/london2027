@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generated_at": null,
+  "source_data_file": "content/audio-narrations.json",
+  "voice": "pf_dora",
+  "lang_code": "p",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "min_recommended_duration_seconds": 60,
+  "total_stops": 40,
+  "generated_count": 0,
+  "skipped_unchanged_count": 0,
+  "under_60s_count": 0,
+  "error_count": 0,
+  "items": {},
+  "under_60s_review": [],
+  "errors": []
+}

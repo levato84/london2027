@@ -1,0 +1,288 @@
+{
+  "source_document": "roteiros_walking_tours_londres.docx",
+  "total_document_narrations": 29,
+  "matched_count": 23,
+  "pending_count": 6,
+  "matches": [
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "start",
+      "stop_order": 1,
+      "stop_title_project": "Aldgate East Underground Station",
+      "stop_title_document": "Parada 1 — Aldgate East",
+      "audio_narration": "Você já reparou na fronteira invisível que cruza exatamente neste ponto? Ao sair da estação de metrô de Aldgate East, olhe para trás e observe os imponentes arranha-céus de aço e vidro da City de Londres. Agora, olhe para a frente e veja as fachadas em tijolos vermelhos das eras vitoriana e georgiana que marcam a entrada no distrito de Tower Hamlets. Esta área é a histórica porta de entrada do East End. Enquanto a vizinha City acumulava capital financeiro ao longo dos séculos, Aldgate permaneceu como o território de acolhimento dos movimentos trabalhistas e das sucessivas ondas migratórias. Uma curiosidade fascinante é que os historiadores urbanos até hoje debatem a origem do nome Aldgate: alguns defendem que vem de Old Gate, o antigo portão leste da muralha romana; outros sugerem Ale-gate, ligado ao comércio de cerveja; e há quem garanta que significava All-Gate, um portão aberto a todos os viajantes. Observe o contraste entre os estilos das construções de cada lado da rua. Onde você sente que termina o império financeiro e começa a história popular de Londres? Siga agora pela Commercial Street em direção ao Old Spitalfields Market."
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "spitalfields-market",
+      "stop_order": 2,
+      "stop_title_project": "Old Spitalfields Market",
+      "stop_title_document": "Parada 2 — Old Spitalfields Market",
+      "audio_narration": "Erga os olhos e observe as elegantes treliças vitorianas de ferro forjado sustentando a imensa cobertura de vidro deste mercado. O Old Spitalfields Market nasceu em 1682, quando o Rei Carlos II concedeu autorização real para o comércio atacadista de carnes e hortaliças nesta antiga área rural fora dos muros da cidade. Ao longo do tempo, o mercado agrícola transformou-se em um epicentro de consumo cultural, antiguidades e gastronomia contemporânea. Mas a verdadeira surpresa está debaixo dos seus pés: durante reformas em 1999, escavações arqueológicas revelaram a estrutura subterrânea da charnel house, o ossuário medieval do Priorado e Hospital de St Mary Spital, fundado ainda no século XII! Repare bem nas marcações interpretativas gravadas no pavimento, que delimitam trechos dessa fascinante descoberta arqueológica. Hoje, este espaço sintetiza a passagem de uma economia de subsistência para o dinamismo da economia criativa de Londres. Ao caminhar entre os estandes atuais, você consegue imaginar a movimentação dos comerciantes vitorianos vendendo provisões debaixo dessa mesma estrutura de ferro?"
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "christ-church",
+      "stop_order": 3,
+      "stop_title_project": "Christ Church Spitalfields",
+      "stop_title_document": "Parada 3 — Christ Church Spitalfields",
+      "audio_narration": "Olhe para o topo da monumental torre ocidental que domina a paisagem e observe como seu capitel piramidal parece tocar o céu. Esta é a Christ Church Spitalfields, projetada pelo célebre arquiteto Nicholas Hawksmoor e erguida entre 1714 e 1729 em estilo Barroco inglês. Sua construção foi financiada pelo Estado britânico como uma demonstração ostensiva de autoridade da Igreja Anglicana em uma região povoada por refugiados protestantes e dissidentes religiosos. Observe o detalhe concreto do seu pórtico dórico monumental com um pedimento curvo interrompido, que cria uma perspectiva dramática quando alinhado à estreita Fournier Street. Uma curiosidade intrigante é que historiadores da arquitetura continuam debatendo os enigmas de Hawksmoor, que integrava estranhas proporções geométricas e elementos de inspiração egípcia em suas igrejas. Como você acha que os imigrantes do século dezoito reagiam a esta imponência estatal bem na porta de suas casas? Siga agora pela Fournier Street para conhecer as residências desses tecelões."
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "fournier-street",
+      "stop_order": 4,
+      "stop_title_project": "Fournier Street",
+      "stop_title_document": "Parada 4 — Fournier Street",
+      "audio_narration": "Caminhe devagar e direcione seu olhar para o topo das fachadas georgianas de tijolos escuros nesta rua construída na década de 1720. Note as amplas janelas contínuas situadas no último andar, nos sótãos das residências. Essas aberturas avantajadas foram projetadas especificamente para maximizar a entrada de luz solar sobre os teares manuais dos mestres tecelões de seda huguenotes, refugiados protestantes que fugiram da França após a revogação do Edito de Nantes em 1685. Observe as portas de madeira entalhada com bandeiras trabalhadas no nível da rua. Uma curiosidade fascinante é que uma lei da época exigia que as janelas fossem recuadas em relação à fachada por segurança contra incêndios, mas os construtores de Spitalfields simplesmente ignoraram a regra para ter mais espaço interno! Mais tarde, essas casas viraram cortiços e hoje abrigam artistas renomados como Gilbert & George. Que histórias essas paredes de tijolos escuros guardam? No final da rua, chegaremos ao número 59."
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "jamme-masjid",
+      "stop_order": 5,
+      "stop_title_project": "Brick Lane Jamme Masjid",
+      "stop_title_document": "Parada 5 — Brick Lane Jamme Masjid (59 Brick Lane)",
+      "audio_narration": "Olhe para o topo da fachada na esquina da Fournier Street e procure um relógio de sol de pedra com a data de 1743 e a inscrição em latim Umbra Sumus, que significa 'Somos sombras'. Este edifício de tijolos georgianos é o palimpsesto religioso definitivo de Londres. Construído em 1743 como La Neuve Église para os protestantes huguenotes, passou a ser uma capela metodista em 1809. Em 1898, adaptou-se como a Grande Sinagoga Machzikei Hadath para acolher os judeus que fugiam dos pogroms no Império Russo. Finalmente, em 1976, transformou-se na mesquita Brick Lane Jamme Masjid para atender aos imigrantes bengaleses. Três religiões abraâmicas cultuaram dentro das mesmas paredes em menos de três séculos! Repare no contraste entre a estrutura histórica georgiana do século dezoito e o moderno minarete metálico instalado na calçada. A inscrição 'Somos sombras' não é um lembrete poético perfeito sobre como as gerações passam, mas o patrimônio permanece?"
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "brick-lane",
+      "stop_order": 6,
+      "stop_title_project": "Brick Lane — trecho sul",
+      "stop_title_document": "Parada 6 — Trecho Sul de Brick Lane",
+      "audio_narration": "Sinta o aroma das especiarias e observe as placas de trânsito ao seu redor, escritas em inglês e no alfabeto bengali. Você está no trecho sul da Brick Lane, o vibrante coração de Banglatown. Este distrito tornou-se o lar da diáspora da região de Sylhet, no Bangladesh, a partir dos anos 1970, transformando a rua com suas tradicionais casas de curry. Mais à frente destaca-se a antiga chaminé da fábrica Old Truman Brewery, uma cervejaria fundada no século dezessete que hoje abriga feiras de design e galerias. Uma curiosidade histórica crucial é que esta rua foi palco de grandes lutas de resistência antirracista: em 1978, a morte violenta do jovem Altab Ali desencadeou uma marcha histórica de mais de dez mil pessoas pela afirmação da comunidade. Observe a colorida street art cobrindo os tijolos industriais. Como a identidade tradicional imigrante e a rápida gentrificação dialogam na paisagem desta rua?"
+    },
+    {
+      "tour_id": "london-01-east-end",
+      "tour_order": 1,
+      "stop_id": "whitechapel-gallery",
+      "stop_order": 7,
+      "stop_title_project": "Whitechapel Gallery",
+      "stop_title_document": "Parada 7 — Whitechapel Gallery (externa)",
+      "audio_narration": "Observe a fachada de pedra em tom claro com arcos assimétricos e entalhes de folhas e plantas. Este é um dos exemplos mais bonitos do estilo Art Nouveau britânico, projetado pelo arquiteto Charles Harrison Townsend. A Whitechapel Gallery foi fundada em 1901 pelo Reverendo Samuel Barnett com a missão revolucionária de democratizar a arte contemporânea para a classe trabalhadora do East End. Uma curiosidade marcante de sua história ocorreu em 1938, quando a galeria foi o único lugar em todo o Reino Unido a exibir a icônica pintura Guernica, de Pablo Picasso, como parte de um protesto internacional contra a Guerra Civil Espanhola. Repare também que a parte superior da fachada parece incompleta: o grande painel de mosaico planejado por Townsend nunca foi instalado por falta de fundos. Vale lembrar que a galeria fecha às segundas-feiras. Que papel a arte pública desempenha em um bairro marcado pela diversidade social?"
+    },
+    {
+      "tour_id": "london-02-arsenal-islington",
+      "tour_order": 2,
+      "stop_id": "emirates",
+      "stop_order": 1,
+      "stop_title_project": "Emirates Stadium",
+      "stop_title_document": "Parada 1 — Emirates Stadium",
+      "audio_narration": "Olhe para a imponência desta arena elíptica de aço e vidro construída para mais de 60 mil torcedores. Inaugurado em 2006, o Emirates Stadium representa a transformação do Arsenal Football Club de um time com raízes operárias em uma potência comercial do futebol globalizado. Ao caminhar pela esplanada, observe as estátuas de bronze que homenageiam ídolos como Thierry Henry e o lendário técnico Herbert Chapman. Um detalhe concreto e carregado de memória histórica está fixado no alto da fachada externa: o relógio original Clock End, transportado diretamente do antigo estádio do clube. Uma curiosidade é que o financiamento corporativo desta nova arena permitiu ao clube preservar a estrutura arquitetônica do antigo campo em Highbury. A atmosfera monumental deste estádio moderno compensa a perda do ambiente comunitário tradicional? Siga agora por cerca de 500 metros pela Avenell Road até o Highbury Square."
+    },
+    {
+      "tour_id": "london-02-arsenal-islington",
+      "tour_order": 2,
+      "stop_id": "highbury-square",
+      "stop_order": 2,
+      "stop_title_project": "Highbury Square — antigo estádio",
+      "stop_title_document": "Parada 2 — Highbury Square (Antigo Arsenal Stadium)",
+      "audio_narration": "Observe a imponente fachada Art Deco em pedra e tijolos na Avenell Road, onde o nome 'Arsenal Stadium' continua gravado. Este foi o templo do Arsenal Football Club de 1913 a 2006. A famosa arquibancada East Stand, projetada em 1936 por Claude Waterlow Ferrier e William Binnie, é um monumento tombado em Grau II. Após a mudança do clube, o escritório Allies and Morrison realizou um projeto pioneiro de reuso adaptativo, convertendo as antigas arquibancadas em centenas de apartamentos de luxo. A grande surpresa está no interior: o mítico gramado transformou-se em um jardim residencial privativo de dois hectares, enquanto o antigo túnel por onde entravam os jogadores virou o corredor de acesso ao parque! Há uma passagem pública para pedestres aberta durante o dia. Esta conversão residencial conseguiu preservar a alma do estádio ou acabou privatizando a memória do futebol?"
+    },
+    {
+      "tour_id": "london-02-arsenal-islington",
+      "tour_order": 2,
+      "stop_id": "highbury-fields",
+      "stop_order": 3,
+      "stop_title_project": "Highbury Fields",
+      "stop_title_document": "Parada 3 — Highbury Fields",
+      "audio_narration": "Respire fundo e contemple esta vasta extensão de gramado em suave aclive, cercada por belas árvores maduras e elegantes residências georgianas e vitorianas. Este é o Highbury Fields, o maior parque e espaço verde público de todo o distrito de Islington. Ele foi demarcado e estritamente protegido pela administração municipal no século dezenove, em pleno auge do adensamento urbano trazido pela Revolução Industrial. Naquela época, urbanistas e médicos sanitaristas consideravam esses parques públicos como 'pulmões urbanos' higienistas essenciais para preservar a saúde e oferecer lazer à população. Observe os detalhes concretos da arquitetura ao redor: as sequências contínuas de moradias conjugadas em formato de terraço (terraced houses), que demonstram o padrão de elegância do loteamento no subúrbio. Uma curiosidade é o debate contínuo sobre a conservação destas áreas verdes frente às pressões comerciais. Como a presença desses refúgios abertos moldou o bem-estar da comunidade local ao longo das gerações?"
+    },
+    {
+      "tour_id": "london-02-arsenal-islington",
+      "tour_order": 2,
+      "stop_id": "upper-street",
+      "stop_order": 4,
+      "stop_title_project": "Upper Street, Islington",
+      "stop_title_document": "Parada 4 — Upper Street",
+      "audio_narration": "Caminhe pela calçada e repare na mistura vibrante de fachadas comerciais vitorianas e residências georgianas que bordejam esta via. Você está na Upper Street, uma artéria histórica que originalmente fazia parte da famosa Great North Road, a estrada que ligava Londres ao norte da Inglaterra. Ao longo do século vinte, este corredor transformou-se no epicentro cultural e teatral de Islington, abrigando palcos vanguardistas e independentes como o famoso Almeida Theatre e o King's Head Theatre. Uma curiosidade marcante de sua trajetória é que a área passou por um dos processos de gentrificação mais rápidos da capital a partir da década de 1970, atraindo intelectuais, artistas e novos estabelecimentos gastronômicos. Observe as pequenas passagens de pedestres que se ramificam a partir da rua principal, como a pitoresca Camden Passage, famosa por seus negociantes de antiguidades. Como esta rua consegue preservar a energia dos seus teatros de vanguarda em meio ao avanço do comércio contemporâneo?"
+    },
+    {
+      "tour_id": "london-03-city-rome-fire",
+      "tour_order": 3,
+      "stop_id": "st-pauls",
+      "stop_order": 1,
+      "stop_title_project": "St Paul’s Cathedral — exterior",
+      "stop_title_document": "Parada 1 — St Paul’s Cathedral",
+      "audio_narration": "Erga os olhos para a monumental cúpula que domina o topo da Ludgate Hill. Existe uma catedral dedicada a São Paulo neste exato local desde o ano 604 depois de Cristo. A versão medieval foi completamente destruída no Grande Incêndio de 1666. A obra-prima atual em estilo Barroco Inglês foi desenhada por Sir Christopher Wren e construída entre 1675 e 1710. Uma das maiores curiosidades de sua engenharia é que a cúpula é na verdade tripla: existe um cone interno de alvenaria escondido, que sustenta a pesada lanterna de pedra sem sobrecarregar o domo visível exterior. Repare nos detalhes da fachada: as paredes superiores laterais são 'muros-tela' ornamentais que servem para esconder os arcobotantes de inspiração gótica. Símbolo supremo da resistência londrina aos bombardeios da Segunda Guerra Mundial, a catedral abriga o túmulo do próprio Wren. Olhando para esta joia arquitetônica, o que sua permanência representa para o espírito de reconstrução da cidade?"
+    },
+    {
+      "tour_id": "london-03-city-rome-fire",
+      "tour_order": 3,
+      "stop_id": "guildhall",
+      "stop_order": 2,
+      "stop_title_project": "Guildhall Yard e anfiteatro romano",
+      "stop_title_document": "Parada 2 — Guildhall Yard e Anfiteatro Romano",
+      "audio_narration": "Olhe para o chão no centro desta praça aberta e acompanhe a faixa contínua de pedras pretas inserida no pavimento. Essa linha curva delimita o perímetro exato do único Anfiteatro Romano descoberto em Londres! Construída no século primeiro depois de Cristo, a arena de Londinium permanecia esquecida até ser revelada em 1988 por arqueólogos durante as obras da Guildhall Art Gallery. O complexo gótico e neoclássico que envolve a praça é o Guildhall, a sede histórica do governo autônomo da City de Londres há mais de oitocentos anos. Uma curiosidade incrível é que você pode descer ao subsolo do museu para ver de perto as fundações originais de pedra e a drenagem por onde passavam os gladiadores. Observe como a arquitetura cívica medieval e moderna repousa diretamente sobre as ruínas do Império Romano. O que esta sobreposição revela sobre a incrível continuidade histórica de Londres?"
+    },
+    {
+      "tour_id": "london-03-city-rome-fire",
+      "tour_order": 3,
+      "stop_id": "royal-exchange",
+      "stop_order": 3,
+      "stop_title_project": "Royal Exchange e Bank",
+      "stop_title_document": "Parada 3 — Royal Exchange e Bank of England",
+      "audio_narration": "Posicione-se no cruzamento e observe o contraste entre dois edifícios monumentais: de um lado, o pórtico neoclássico da Royal Exchange; do outro, a fortaleza de pedra do Bank of England. A Royal Exchange foi fundada em 1565 por Sir Thomas Gresham para ser a primeira bolsa de mercadorias da cidade. O prédio atual, com seu magnífico frontão esculpido por Richard Westmacott, data dos anos 1840. Em frente, o Banco da Inglaterra ocupa todo o quarteirão. Repare no detalhe concreto e curioso da sua fachada externa: projetada pelo genial arquiteto Sir John Soane, ela é um muro completamente 'cego', sem qualquer janela no nível do chão. Isso foi desenhado de forma estratégica como uma estrutura defensiva inexpugnável para proteger as reservas de ouro de invasões ou saques. De que maneira essa arquitetura imponente ajudou a consolidar Londres como o centro financeiro do comércio global no século dezenove?"
+    },
+    {
+      "tour_id": "london-03-city-rome-fire",
+      "tour_order": 3,
+      "stop_id": "leadenhall",
+      "stop_order": 4,
+      "stop_title_project": "Leadenhall Market",
+      "stop_title_document": "Parada 4 — Leadenhall Market",
+      "audio_narration": "Olhe para cima e admire a deslumbrante estrutura vitoriana de ferro forjado e vidro, pintada em ricos tons de marrom, verde-escuro e creme. Projetado em 1881 pelo arquiteto Sir Horace Jones, o Leadenhall Market é um dos mercados mais bem preservados da era vitoriana. No entanto, sua história é ainda mais antiga: este local coincide exatamente com o centro geométrico do antigo Fórum e Basílica Romana de Londinium. Uma curiosidade incrível é que restos dos pilares da basílica romana original ainda estão preservados sob os pisos de algumas das lojas contemporâneas! Observe os detalhes ornamentais nas entradas do mercado, onde se destacam esculturas gravadas dos dragões, os guardiões heráldicos oficiais da City de Londres. O espaço passou de mercado medieval de aves para um elegante ponto de sociabilidade corporativa. Como a elegância da arquitetura vitoriana transforma a experiência de caminhar sobre o antigo centro do Império Romano?"
+    },
+    {
+      "tour_id": "london-03-city-rome-fire",
+      "tour_order": 3,
+      "stop_id": "monument",
+      "stop_order": 5,
+      "stop_title_project": "Monument to the Great Fire",
+      "stop_title_document": "Parada 5 — Monument to the Great Fire of London",
+      "audio_narration": "Siga o alinhamento da coluna de pedra de Portland até o topo e observe a reluzente Urna de Fogo em bronze dourado. Conhecido simplesmente como The Monument, este pilar dórico foi projetado por Sir Christopher Wren e pelo cientista Robert Hooke entre 1671 e 1677 para comemorar a reconstrução da capital após o Grande Incêndio de 1666. Repare em um detalhe concreto carregado de exatidão matemática: a coluna mede exatos 61 metros de altura, correspondendo à distância precisa até o ponto inicial do fogo na padaria de Thomas Farriner, na Pudding Lane! Uma curiosidade científica fascinante é que Hooke projetou o interior oco da coluna para funcionar como um telescópio zenital e laboratório de gravidade, embora o balanço causado pelas carruagens tenha inviabilizado os testes. Observe também o baixo-relevo de Caius Gabriel Cibber na base. Como esta estrutura conseguiu transformar a memória de uma tragédia devastadora em um símbolo de progresso e renovação urbana?"
+    },
+    {
+      "tour_id": "london-05-greenwich",
+      "tour_order": 5,
+      "stop_id": "cutty-sark",
+      "stop_order": 1,
+      "stop_title_project": "Cutty Sark",
+      "stop_title_document": "Parada 1 — Cutty Sark",
+      "audio_narration": "Olhe para cima e contemple a imponente estrutura de mastro e velas deste lendário navio suspenso sobre uma gaiola de aço e dossel de vidro. Construído na Escócia em 1869 para competir nas velozes corridas de chá da China, o Cutty Sark é o último clipper de casco misto — com maderame de teca sobre estrutura interna de ferro — preservado no mundo. Uma curiosidade incrível do seu projeto de conservação é que os visitantes podem caminhar por baixo da embarcação para admirar de perto a quilha original revestida de liga de cobre! Este detalhe em cobre servia para proteger o casco da incrustação de moluscos e reduzir o atrito durante longas viagens oceânicas. O navio simboliza o auge da engenharia de navegação a vela antes do domínio definitivo dos vapores e da abertura do Canal de Suez. Ao olhar para essas linhas arrojadas, você consegue imaginar a velocidade e o perigo de cruzar os oceanos no século dezenove? Dirija-se agora aos edifícios simétricos do Old Royal Naval College."
+    },
+    {
+      "tour_id": "london-05-greenwich",
+      "tour_order": 5,
+      "stop_id": "old-royal-naval-college",
+      "stop_order": 2,
+      "stop_title_project": "Old Royal Naval College — exterior",
+      "stop_title_document": "Parada 2 — Old Royal Naval College (externa)",
+      "audio_narration": "Observe a perfeita simetria dos dois grandes blocos de edifícios alinhados em direção ao rio Tâmisa. Projetado no final do século dezessete pelo genial Sir Christopher Wren — com a colaboração de Nicholas Hawksmoor e John Vanbrugh —, o complexo nasceu como o Hospital Real de Marinheiros de Greenwich. Uma curiosidade histórica fascinante sobre esta composição grandiosa é que a divisão em dois blocos separados foi uma exigência da Rainha Maria II, que não queria ter a vista do rio bloqueada a partir da Queen's House! No interior do complexo fica o famoso Painted Hall, cujas pinturas barrocas de Sir James Thornhill celebraram a potência naval britânica. Repare nos detalhes das colunas duplas e na solenidade do portal de entrada. Tombado como Patrimônio Mundial da UNESCO, este espaço une filantropia estatal e propaganda imperial. Como a escala monumental deste palácio expressava a ambição marítima da monarquia? Avance no sentido do parque em direção à Queen's House."
+    },
+    {
+      "tour_id": "london-05-greenwich",
+      "tour_order": 5,
+      "stop_id": "queens-house",
+      "stop_order": 3,
+      "stop_title_project": "Queen’s House",
+      "stop_title_document": "Parada 3 — Queen’s House",
+      "audio_narration": "Contemple as proporções harmoniosas e a elegante sobriedade da fachada revestida de pedra clara. Projetada pelo arquiteto Inigo Jones entre 1616 e 1635 para a Rainha Anne da Dinamarca, esta residência é um marco histórico revolucionário: trata-se do primeiro edifício inteiramente clássico de inspiração palladiana construído na Inglaterra. A sua construção marcou uma ruptura decisiva com a tradição gótica e Tudor de tijolos vermelhos que predominava na era elisabetana. No interior, destaca-se uma curiosidade arquitetônica espetacular: a Tulip Stairs, a primeira escadaria em espiral autoportante da Grã-Bretanha, cujos degraus de pedra se apoiam uns nos outros sem necessitar de nenhuma coluna central de suporte! Repare também no pátio central, projetado como um cubo perfeito. Como a chegada dos ideais de simetria do Renascimento italiano transformou o gosto estético da Corte real inglesa? Siga agora em direção ao vizinho National Maritime Museum."
+    },
+    {
+      "tour_id": "london-05-greenwich",
+      "tour_order": 5,
+      "stop_id": "maritime-museum",
+      "stop_order": 4,
+      "stop_title_project": "National Maritime Museum",
+      "stop_title_document": "Parada 4 — National Maritime Museum",
+      "audio_narration": "Observe as extensas colunatas neoclássicas e a moderna estrutura de vidro que cobre o pátio central do complexo. O National Maritime Museum, inaugurado em 1937 nos edifícios da antiga Royal Hospital School, abriga a maior e mais completa coleção de história marítima do planeta. Seu acervo documental e de objetos abrange séculos de exploração oceanográfica, batalhas e comércio colonial. Entre as suas preciosidades mais célebres está um detalhe impressionante e comovedor: o uniforme militar original usado pelo Lorde Nelson na Batalha de Trafalgar em 1805, onde ainda é possível ver o pequeno furo de bala no ombro esquerdo que tirou sua vida no momento da vitória! O museu abriga também raras barcaças reais douradas e mapas históricos de navegação. Ao percorrer essas galerias, como a sociedade contemporânea reavalia as conquistas e os custos da expansão marítima imperial? Continue subindo a colina do parque até o Observatório."
+    },
+    {
+      "tour_id": "london-06-barts-charterhouse",
+      "tour_order": 6,
+      "stop_id": "barts",
+      "stop_order": 1,
+      "stop_title_project": "Barts North Wing e Great Hall",
+      "stop_title_document": "Parada 1 — Barts North Wing",
+      "audio_narration": "Observe a distinta fachada de pedra desenhada pelo arquiteto James Gibbs entre 1730 e 1734. Você está na North Wing do St Bartholomew's, o hospital mais antigo do Reino Unido, fundado em 1123 por Rahere e em funcionamento ininterrupto no mesmo local há mais de nove séculos! O prédio acabou de passar por uma restauração exemplar de 9,5 milhões de libras e reabriu recentemente ao público. No seu interior destaca-se a célebre Hogarth Stair, cujas paredes ostentam duas pinturas monumentais de William Hogarth. Uma curiosidade incrível é que Hogarth pintou essas telas gratuitamente para demonstrar que os artistas britânicos eram tão talentosos quanto os mestres italianos! Repare também nos painéis de madeira do Great Hall, gravados com nomes de mais de três mil doadores históricos. O acesso é gratuito às segundas, terças e primeiro domingo do mês. O que esta aliança entre arte e medicina representa para o acolhimento hospitalar? Caminhe agora até a Charterhouse Square."
+    },
+    {
+      "tour_id": "london-06-barts-charterhouse",
+      "tour_order": 6,
+      "stop_id": "charterhouse",
+      "stop_order": 2,
+      "stop_title_project": "Charterhouse Square e museu",
+      "stop_title_document": "Parada 2 — Charterhouse",
+      "audio_narration": "Atravesse o portão e observe os muros de pedra medieval e os pátios preservados da era Tudor. A Charterhouse nasceu em 1348 como cemitério de emergência para as vítimas da tragédia da Peste Negra, transformando-se em seguida em um mosteiro da Ordem dos Cartusianos. Após a Dissolução dos Mosteiros por Henrique VIII e sua fase como mansão nobre, o comerciante Thomas Sutton comprou o imóvel em 1611 para criar uma fundação de caridade e asilo. A maior curiosidade do local é que ele continua operando até hoje como moradia comunitária para idosos conhecidos como 'Irmãos' (Brothers)! Observe o detalhe arquitetônico do claustro de pedra Norfolk Cloister e o monumento a Sutton na Capela. O museu e a capela têm entrada gratuita de terça a sábado, das 10h30 às 16h30. Como este enclave de acolhimento filantrópico conseguiu manter sua paz no coração de Londres? Caminhe agora até o vizinho Smithfield Market."
+    },
+    {
+      "tour_id": "london-06-barts-charterhouse",
+      "tour_order": 6,
+      "stop_id": "smithfield",
+      "stop_order": 3,
+      "stop_title_project": "Smithfield Market e praça",
+      "stop_title_document": "Parada 3 — Smithfield Market",
+      "audio_narration": "Olhe para as quatro torres de canto em tijolo vermelho com cúpulas foliadas no estilo renascentista francês que marcam o Smithfield Market. Desenhado pelo arquiteto Sir Horace Jones e inaugurado em 1868, este é o grande mercado coberto atacadista de carnes da capital. Porém, a história deste espaço aberto é muito mais dramática: na Idade Média, o local era usado para feiras de gado e execuções públicas violentas, incluindo a execução do líder escocês William Wallace em 1305 e de mártires religiosos no período Tudor. Uma curiosidade marcante é que o espaço vive um momento histórico de transição: as atividades comerciais atacadistas serão transferidas para que o impressionante complexo vitoriano seja reformado para abrigar a nova sede do Museum of London! Observe os imponentes arcos de ferro forjado sobre a via central de carga. Como a arquitetura vitoriana consegue ressignificar um local com um passado de execuções em um futuro polo cultural público?"
+    }
+  ],
+  "pending": [
+    {
+      "tour_id": "london-04-baker-marylebone",
+      "tour_order": 4,
+      "document_tour_title": "Tour 4 — Baker Street & Marylebone",
+      "document_stop_title": "Parada 1 — Baker Street e Marylebone High Street",
+      "reason": "Parada combinada no documento; o projeto possui 4 paradas distintas (baker-station, holmes-museum, marylebone-high-street, manchester-square). Conforme regra de não dividir paradas combinadas e não adivinhar associações ambíguas, as 4 narrações anteriores foram mantidas.",
+      "candidate_stop_ids": [
+        "baker-station",
+        "holmes-museum",
+        "marylebone-high-street",
+        "manchester-square"
+      ],
+      "audio_narration": "Ao caminhar por esta travessia, você repara como o movimento comercial agitado da Baker Street dá lugar repentino à elegância quase residencial e contida da Marylebone High Street? Este distrito exemplifica o refinamento do planejamento urbano georgiano do século dezoito, quando grandes famílias aristocráticas iniciaram o loteamento planejado dessas antigas terras rurais. Embora Baker Street seja mundialmente famosa no imaginário popular como o endereço fictício do detetive Sherlock Holmes — o mítico número 221B —, a verdadeira alma do bairro revela uma sobreposição fascinante entre o prestígio médico e a alta cultura. Observe nas paredes ao redor as placas comemorativas azuis, as famosas Blue Plaques, que marcam as residências de ilustres personalidades históricas que viveram aqui. Uma curiosidade documentada é a presença da Wallace Collection, instalada na histórica Manchester Square, que preserva um dos acervos de arte decorativa e pinturas mais valiosos da Europa. Repare na preservação impecável das fachadas georgianas e no contraste entre os estabelecimentos artesanais locais e as antigas residências senhoriais. Como a ficção literária e a preservação do patrimônio aristocrático georgiano se entrelaçam para construir a identidade contemporânea deste bairro?"
+    },
+    {
+      "tour_id": "london-05-greenwich",
+      "tour_order": 5,
+      "document_tour_title": "Tour 5 — Greenwich (18/01)",
+      "document_stop_title": "Parada 5 — Royal Observatory (fechado)",
+      "reason": "Não existe parada correspondente no JSON de london-05-greenwich (que contém apenas 4 paradas: cutty-sark, old-royal-naval-college, queens-house, maritime-museum). Nenhuma parada foi criada nem mesclada.",
+      "candidate_stop_ids": [],
+      "audio_narration": "Dirija seu olhar para a Flamsteed House no topo da colina e observe a famosa bola de tempo (Time Ball) vermelha sobre a torre ocidental. Fundado em 1675 pelo Rei Carlos II e desenhado por Sir Christopher Wren, este observatório foi criado para mapear as estrelas e resolver o desafio da longitude na navegação marítima. É aqui que passa a linha oficial do Meridiano Zero e onde John Harrison desenvolveu seus revolucionários cronômetros marítimos. Uma curiosidade marcante é a bola vermelha: a partir de 1833, ela subia e caía diariamente às 13:00 para que os marinheiros no rio calibrassem seus relógios de bordo. Atenção operacional: o complexo principal encontra-se temporariamente fechado para restauro estrutural pelo projeto First Light. Como a divisão cartesiana do espaço e do tempo estabelecida aqui transformou o comércio e a navegação global?"
+    },
+    {
+      "tour_id": "london-07-british-museum",
+      "tour_order": 7,
+      "document_tour_title": "Tour 7 — British Museum (20/01)",
+      "document_stop_title": "Parada 1 — Entrada Great Russell Street e Contexto Monumental",
+      "reason": "Associação ambígua pelo título e escopo: no projeto a Parada 1 intitula-se 'Great Court' (espaço interior) e há mais 4 paradas de galerias internas; no documento trata-se da fachada externa na Great Russell Street com seleção de salas marcada como pendente. Mantidas as 5 narrações anteriores.",
+      "candidate_stop_ids": [
+        "great-court"
+      ],
+      "audio_narration": "Posicione-se diante dos grandes portões de ferro da Great Russell Street e contemple a monumental fachada composta por 44 colunas jônicas estriadas em formato de 'U'. Fundado em 1753 a partir da coleção do médico Sir Hans Sloane, este templo do conhecimento público ganhou seu edifício Neogrego entre 1823 e 1852, com projeto do arquiteto Sir Robert Smirke. Observe o detalhe no pedimento triangular ocidental: uma escultura monumental criada por Sir Richard Westmacott representando 'O Progresso da Civilização'. Uma curiosidade técnica fascinante é que, por trás da clássica pedra de Portland, Smirke construiu uma estrutura metálica revolucionária com vigas de ferro fundido, tijolos refratários e fundações de concreto maciço para evitar incêndios! Projetado no século dezenove para receber cem mil visitantes por ano, o museu hoje acolhe mais de 6,5 milhões de pessoas anualmente. Como esta fachada Neogrega projetava o poder cultural e imperial de Londres no século dezenove?"
+    },
+    {
+      "tour_id": "london-08-temple-fleet-street",
+      "tour_order": 8,
+      "document_tour_title": "Tour 8 — Temple, Inner Temple & Fleet Street",
+      "document_stop_title": "Parada 1 — Temple Church e Enclave de Inner Temple",
+      "reason": "Parada combinada no documento reunindo Temple Church (parada 1 no JSON) e Inner Temple (parada 2 no JSON), além de citar Fleet Street (parada 3 no JSON). Mantidas as 3 narrações anteriores sem dividir o texto.",
+      "candidate_stop_ids": [
+        "temple-church",
+        "inner-temple",
+        "fleet-street"
+      ],
+      "audio_narration": "Você já percebeu como o ruído intenso do tráfego da Fleet Street desaparece completamente no instante em que atravessamos os portões de pedra e entramos nesses pátios silenciosos pavimentados com paralelepípedos? Fundado no século doze pela lendária Ordem dos Cavaleiros Templários como sua sede inglesa, este enclave abriga a extraordinária Temple Church, cuja igreja redonda medieval (Round Church) foi erguida na década de 1160. Após a dissolução da ordem, o espaço transformou-se no coração jurídico da Grã-Bretanha, sediando duas das quatro Inns of Court: Inner Temple e Middle Temple. Uma curiosidade política surpreendente é que o distrito possui o status legal de enclave autônomo com funções municipais próprias, reguladas até hoje pelo Temples Order de 1971! Severamente atingido pelos bombardeios alemães durante o Blitz na Segunda Guerra Mundial, o complexo passou por uma meticulosa reconstrução liderada por arquitetos como Edward Maufe e Hubert Worthington. Observe a transição visual entre a arquitetura gótica medieval, os pátios georgianos de King's Bench Walk e as reconstruções do pós-guerra. Como a memória dos cavaleiros medievais continua viva na rotina solene dos advogados e juízes que caminham por estes jardins?"
+    },
+    {
+      "tour_id": "london-09-chelsea-stamford-bridge",
+      "tour_order": 9,
+      "document_tour_title": "Tour 9 — Chelsea, Stamford Bridge & King's Road",
+      "document_stop_title": "Parada 1 — King's Road e Stamford Bridge",
+      "reason": "Parada combinada no documento reunindo King’s Road (parada 2 no JSON) e Stamford Bridge (parada 1 no JSON). Mantidas as 2 narrações anteriores sem dividir o texto.",
+      "candidate_stop_ids": [
+        "stamford-bridge",
+        "kings-road"
+      ],
+      "audio_narration": "Olhe para a movimentação elegante das vitrines e boutiques de moda ao longo desta via de três quilômetros de extensão. A King's Road nasceu no século dezessete como uma estrada estritamente privada criada pelo Rei Carlos II para conectar seus palácios. No século vinte, contudo, a via passou por uma revolução cultural sem precedentes: nos anos 1960, tornou-se o epicentro do movimento Swinging London sob a influência da estilista Mary Quant, e na década de 1970 virou o berço da subcultura Punk com Vivienne Westwood e Malcolm McLaren. Na extremidade oeste do percurso surgem os portões e instalações do estádio Stamford Bridge, a histórica casa do Chelsea Football Club. Uma curiosidade marcante sustentada pelas fontes é como uma rota de acesso privativo da monarquia absolutista se metamorfoseou no maior laboratório de contracultura, moda jovem e identidade pop do Reino Unido. Observe as placas informativas espalhadas pela calçada e a arquitetura das lojas que mantêm vivo o legado do design vanguardista. Onde você consegue enxergar, no ritmo comercial refinado de hoje, os vestígios da rebeldia punk que chocou Londres há cinco décadas?"
+    },
+    {
+      "tour_id": "london-10-battersea",
+      "tour_order": 10,
+      "document_tour_title": "Tour 10 — Battersea Power Station & Lift 109",
+      "document_stop_title": "Parada 1 — Battersea Power Station e Chaminé Lift 109",
+      "reason": "Parada combinada no documento reunindo Battersea Power Station (parada 1 no JSON) e The Chimney Lift / Lift 109 (parada 2 no JSON). Mantidas as 3 narrações anteriores sem dividir o texto.",
+      "candidate_stop_ids": [
+        "power-station",
+        "chimney-lift"
+      ],
+      "audio_narration": "Direcione seu olhar para o topo das quatro monumentais chaminés brancas de cem metros de altura que coroam esta impressionante estrutura de tijolos. Projetada nas décadas de 1930 e 1950 pelo célebre arquiteto Sir Giles Gilbert Scott — o mesmo criador das famosas cabines telefônicas vermelhas britânicas —, a Battersea Power Station é uma das maiores catedrais da arquitetura industrial Art Deco do mundo. Após produzir quase um quinto da eletricidade de Londres, a usina foi desativada e passou por décadas de abandono antes de passar por uma gigantesca requalificação urbanística que a transformou em um bairro de uso misto com residências, lojas e restaurantes. Uma curiosidade tecnológica fascinante é a atração Lift 109: um elevador panorâmico de vidro instalado dentro da chaminé noroeste que ascende até o topo, a 109 metros de altitude, proporcionando uma vista de 360 graus sobre a capital! Observe na fachada as marcantes estriações verticais de tijolos e, no interior, os pilares canelados do majestoso Turbine Hall A. De que maneira a conversão deste gigante industrial em espaço de consumo e lazer redefiniu a relação de Londres com o seu patrimônio do século vinte?"
+    }
+  ]
+}
