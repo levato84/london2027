@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "audioBasePaths": {
+    "pt": "/audio/pt/",
+    "en": "/audio/en/"
+  },
+  "fileNaming": {
+    "pt": "{audioId}.mp3",
+    "en": "{audioId}_en.mp3"
+  },
+  "tours": [
+    {
+      "tourId": "london-01-east-end",
+      "stops": [
+        { "stopId": "start", "audioId": "T1-P01" },
+        { "stopId": "spitalfields-market", "audioId": "T1-P02" },
+        { "stopId": "christ-church", "audioId": "T1-P03" },
+        { "stopId": "fournier-street", "audioId": "T1-P04" },
+        { "stopId": "jamme-masjid", "audioId": "T1-P05" },
+        { "stopId": "brick-lane", "audioId": "T1-P06" },
+        { "stopId": "whitechapel-gallery", "audioId": "T1-P07" }
+      ]
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "stops": [
+        { "stopId": "emirates", "audioId": "T2-P01" },
+        { "stopId": "highbury-square", "audioId": "T2-P02" },
+        { "stopId": "highbury-fields", "audioId": "T2-P03" },
+        { "stopId": "upper-street", "audioId": "T2-P04" }
+      ]
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "stops": [
+        { "stopId": "st-pauls", "audioId": "T3-P01" },
+        { "stopId": "guildhall", "audioId": "T3-P02" },
+        { "stopId": "royal-exchange", "audioId": "T3-P03" },
+        { "stopId": "leadenhall", "audioId": "T3-P04" },
+        { "stopId": "monument", "audioId": "T3-P05" }
+      ]
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "stops": [
+        { "stopId": "baker-station", "audioId": "T4-P01", "note": "Narração panorâmica do bairro; é o único áudio disponível para este tour." },
+        { "stopId": "holmes-museum", "audioId": null },
+        { "stopId": "marylebone-high-street", "audioId": null },
+        { "stopId": "manchester-square", "audioId": null }
+      ]
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "stops": [
+        { "stopId": "cutty-sark", "audioId": "T5-P01" },
+        { "stopId": "old-royal-naval-college", "audioId": "T5-P02" },
+        { "stopId": "queens-house", "audioId": "T5-P03" },
+        { "stopId": "maritime-museum", "audioId": "T5-P04" }
+      ]
+    },
+    {
+      "tourId": "london-06-barts-charterhouse",
+      "stops": [
+        { "stopId": "barts", "audioId": "T6-P01" },
+        { "stopId": "charterhouse", "audioId": "T6-P02" },
+        { "stopId": "smithfield", "audioId": "T6-P03" }
+      ]
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "stops": [
+        { "stopId": "great-court", "audioId": "T7-P01" },
+        { "stopId": "rosetta", "audioId": null },
+        { "stopId": "parthenon", "audioId": null },
+        { "stopId": "sutton-hoo", "audioId": null },
+        { "stopId": "lewis-chessmen", "audioId": null }
+      ]
+    },
+    {
+      "tourId": "london-08-temple-fleet-street",
+      "stops": [
+        { "stopId": "temple-church", "audioId": "T8-P01", "note": "Narração panorâmica do complexo Temple; é o único áudio disponível para este tour." },
+        { "stopId": "inner-temple", "audioId": null },
+        { "stopId": "fleet-street", "audioId": null }
+      ]
+    },
+    {
+      "tourId": "london-09-chelsea-stamford-bridge",
+      "stops": [
+        { "stopId": "stamford-bridge", "audioId": null },
+        { "stopId": "kings-road", "audioId": "T9-P01", "note": "O texto trata principalmente da King's Road e menciona Stamford Bridge; associado à parada pelo conteúdo, não pela posição." }
+      ]
+    },
+    {
+      "tourId": "london-10-battersea",
+      "stops": [
+        { "stopId": "power-station", "audioId": "T10-P01", "note": "Narração da usina que também menciona a atração Lift 109." },
+        { "stopId": "chimney-lift", "audioId": null },
+        { "stopId": "battersea-park", "audioId": null }
+      ]
+    }
+  ],
+  "unmappedAudioIds": [
+    {
+      "audioId": "T5-P05",
+      "reason": "A narração é sobre o Royal Observatory/Prime Meridian, mas essa parada não aparece na lista atual de stop.id fornecida."
+    }
+  ],
+  "notes": [
+    "As paradas com audioId null não têm narração correspondente entre os 29 IDs disponíveis; o app deve manter o fallback de texto e não tentar carregar um arquivo inexistente.",
+    "Há 40 paradas e 29 áudios. Desses, T5-P05 refere-se ao Royal Observatory, ausente da lista de paradas atual; por isso, 28 dos 29 áudios foram associados às paradas listadas.",
+    "Os caminhos no JSON são caminhos públicos relativos à raiz do site. Confirme que os arquivos foram sincronizados no workspace do Build antes de testar."
+  ]
+}
