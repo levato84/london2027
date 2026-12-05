@@ -218,6 +218,40 @@ export interface AudioIndexManifest {
   errors: AudioGenerationErrorItem[];
 }
 
+export interface AudioMapStopEntry {
+  stopId: string;
+  stopOrder: number;
+  stopName: string;
+  audioId: string | null;
+  pt: string | null;
+  en: string | null;
+  expectedPt: string | null;
+  expectedEn: string | null;
+  mapped: boolean;
+  note?: string;
+}
+
+export interface AudioMapTourEntry {
+  tourId: string;
+  tourOrder: number;
+  tourTitle: string;
+  stops: AudioMapStopEntry[];
+}
+
+export interface AudioMapManifest {
+  version: number;
+  checkedAt: string;
+  audioBasePaths: {
+    pt: string;
+    en: string;
+  };
+  fileNaming: {
+    pt: string;
+    en: string;
+  };
+  tours: AudioMapTourEntry[];
+}
+
 export interface TourStopRecord {
   index: number;
   id: string;

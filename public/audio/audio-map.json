@@ -1,0 +1,1065 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-05T04:10:11.182Z",
+  "audioBasePaths": {
+    "pt": "audio/pt/",
+    "en": "audio/en/"
+  },
+  "fileNaming": {
+    "pt": "{audioId}.mp3",
+    "en": "{audioId}_en.mp3"
+  },
+  "inventory": {
+    "ptFilesFound": [],
+    "enFilesFound": [],
+    "totalTours": 10,
+    "totalStops": 40,
+    "ptMappedCount": 0,
+    "enMappedCount": 0,
+    "unmappedStopCount": 40
+  },
+  "tours": [
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "tourTitle": "East End: Spitalfields, Brick Lane e Whitechapel",
+      "stops": [
+        {
+          "stopId": "start",
+          "stopOrder": 1,
+          "stopName": "Aldgate East Underground Station",
+          "audioId": "T1-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P01.mp3",
+          "expectedEn": "audio/en/T1-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "spitalfields-market",
+          "stopOrder": 2,
+          "stopName": "Old Spitalfields Market",
+          "audioId": "T1-P02",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P02.mp3",
+          "expectedEn": "audio/en/T1-P02_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "christ-church",
+          "stopOrder": 3,
+          "stopName": "Christ Church Spitalfields",
+          "audioId": "T1-P03",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P03.mp3",
+          "expectedEn": "audio/en/T1-P03_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "fournier-street",
+          "stopOrder": 4,
+          "stopName": "Fournier Street",
+          "audioId": "T1-P04",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P04.mp3",
+          "expectedEn": "audio/en/T1-P04_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "jamme-masjid",
+          "stopOrder": 5,
+          "stopName": "Brick Lane Jamme Masjid",
+          "audioId": "T1-P05",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P05.mp3",
+          "expectedEn": "audio/en/T1-P05_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "brick-lane",
+          "stopOrder": 6,
+          "stopName": "Brick Lane — trecho sul",
+          "audioId": "T1-P06",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P06.mp3",
+          "expectedEn": "audio/en/T1-P06_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "whitechapel-gallery",
+          "stopOrder": 7,
+          "stopName": "Whitechapel Gallery",
+          "audioId": "T1-P07",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T1-P07.mp3",
+          "expectedEn": "audio/en/T1-P07_en.mp3",
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "tourOrder": 2,
+      "tourTitle": "Arsenal, Highbury e Islington",
+      "stops": [
+        {
+          "stopId": "emirates",
+          "stopOrder": 1,
+          "stopName": "Emirates Stadium",
+          "audioId": "T2-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T2-P01.mp3",
+          "expectedEn": "audio/en/T2-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "highbury-square",
+          "stopOrder": 2,
+          "stopName": "Highbury Square — antigo estádio",
+          "audioId": "T2-P02",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T2-P02.mp3",
+          "expectedEn": "audio/en/T2-P02_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "highbury-fields",
+          "stopOrder": 3,
+          "stopName": "Highbury Fields",
+          "audioId": "T2-P03",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T2-P03.mp3",
+          "expectedEn": "audio/en/T2-P03_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "upper-street",
+          "stopOrder": 4,
+          "stopName": "Upper Street, Islington",
+          "audioId": "T2-P04",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T2-P04.mp3",
+          "expectedEn": "audio/en/T2-P04_en.mp3",
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "tourTitle": "City of London: romanos, comércio e o Grande Incêndio",
+      "stops": [
+        {
+          "stopId": "st-pauls",
+          "stopOrder": 1,
+          "stopName": "St Paul’s Cathedral — exterior",
+          "audioId": "T3-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T3-P01.mp3",
+          "expectedEn": "audio/en/T3-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "guildhall",
+          "stopOrder": 2,
+          "stopName": "Guildhall Yard e anfiteatro romano",
+          "audioId": "T3-P02",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T3-P02.mp3",
+          "expectedEn": "audio/en/T3-P02_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "royal-exchange",
+          "stopOrder": 3,
+          "stopName": "Royal Exchange e Bank",
+          "audioId": "T3-P03",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T3-P03.mp3",
+          "expectedEn": "audio/en/T3-P03_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "leadenhall",
+          "stopOrder": 4,
+          "stopName": "Leadenhall Market",
+          "audioId": "T3-P04",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T3-P04.mp3",
+          "expectedEn": "audio/en/T3-P04_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "monument",
+          "stopOrder": 5,
+          "stopName": "Monument to the Great Fire",
+          "audioId": "T3-P05",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T3-P05.mp3",
+          "expectedEn": "audio/en/T3-P05_en.mp3",
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "tourOrder": 4,
+      "tourTitle": "Baker Street e Marylebone: Sherlock, metrô e cidade literária",
+      "stops": [
+        {
+          "stopId": "baker-station",
+          "stopOrder": 1,
+          "stopName": "Baker Street Station e estátua de Sherlock Holmes",
+          "audioId": "T4-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T4-P01.mp3",
+          "expectedEn": "audio/en/T4-P01_en.mp3",
+          "mapped": false,
+          "note": "Narração panorâmica do bairro; é o único áudio disponível para este tour."
+        },
+        {
+          "stopId": "holmes-museum",
+          "stopOrder": 2,
+          "stopName": "Sherlock Holmes Museum / endereço literário 221B",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "marylebone-high-street",
+          "stopOrder": 3,
+          "stopName": "Marylebone High Street",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "manchester-square",
+          "stopOrder": 4,
+          "stopName": "Manchester Square — extensão opcional",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "tourOrder": 5,
+      "tourTitle": "Greenwich: navegação, tempo e rio",
+      "stops": [
+        {
+          "stopId": "cutty-sark",
+          "stopOrder": 1,
+          "stopName": "Cutty Sark",
+          "audioId": "T5-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T5-P01.mp3",
+          "expectedEn": "audio/en/T5-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "old-royal-naval-college",
+          "stopOrder": 2,
+          "stopName": "Old Royal Naval College — exterior",
+          "audioId": "T5-P02",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T5-P02.mp3",
+          "expectedEn": "audio/en/T5-P02_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "queens-house",
+          "stopOrder": 3,
+          "stopName": "Queen’s House",
+          "audioId": "T5-P03",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T5-P03.mp3",
+          "expectedEn": "audio/en/T5-P03_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "maritime-museum",
+          "stopOrder": 4,
+          "stopName": "National Maritime Museum",
+          "audioId": "T5-P04",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T5-P04.mp3",
+          "expectedEn": "audio/en/T5-P04_en.mp3",
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-06-barts-charterhouse",
+      "tourOrder": 6,
+      "tourTitle": "Barts, Charterhouse e Smithfield",
+      "stops": [
+        {
+          "stopId": "barts",
+          "stopOrder": 1,
+          "stopName": "Barts North Wing e Great Hall",
+          "audioId": "T6-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T6-P01.mp3",
+          "expectedEn": "audio/en/T6-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "charterhouse",
+          "stopOrder": 2,
+          "stopName": "Charterhouse Square e museu",
+          "audioId": "T6-P02",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T6-P02.mp3",
+          "expectedEn": "audio/en/T6-P02_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "smithfield",
+          "stopOrder": 3,
+          "stopName": "Smithfield Market e praça",
+          "audioId": "T6-P03",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T6-P03.mp3",
+          "expectedEn": "audio/en/T6-P03_en.mp3",
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "tourTitle": "British Museum: objetos, poder e proveniência",
+      "stops": [
+        {
+          "stopId": "great-court",
+          "stopOrder": 1,
+          "stopName": "Great Court",
+          "audioId": "T7-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T7-P01.mp3",
+          "expectedEn": "audio/en/T7-P01_en.mp3",
+          "mapped": false
+        },
+        {
+          "stopId": "rosetta",
+          "stopOrder": 2,
+          "stopName": "Pedra de Roseta — Room 4",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "parthenon",
+          "stopOrder": 3,
+          "stopName": "Esculturas do Partenon",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "sutton-hoo",
+          "stopOrder": 4,
+          "stopName": "Sutton Hoo — Room 41",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "lewis-chessmen",
+          "stopOrder": 5,
+          "stopName": "Lewis Chessmen — Room 40",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-08-temple-fleet-street",
+      "tourOrder": 8,
+      "tourTitle": "Temple, Inns of Court e Fleet Street",
+      "stops": [
+        {
+          "stopId": "temple-church",
+          "stopOrder": 1,
+          "stopName": "Temple Church",
+          "audioId": "T8-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T8-P01.mp3",
+          "expectedEn": "audio/en/T8-P01_en.mp3",
+          "mapped": false,
+          "note": "Narração panorâmica do complexo Temple; é o único áudio disponível para este tour."
+        },
+        {
+          "stopId": "inner-temple",
+          "stopOrder": 2,
+          "stopName": "Inner Temple e jardins (acesso sujeito a portões)",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "fleet-street",
+          "stopOrder": 3,
+          "stopName": "Fleet Street e Inner Temple Gatehouse",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        }
+      ]
+    },
+    {
+      "tourId": "london-09-chelsea-stamford-bridge",
+      "tourOrder": 9,
+      "tourTitle": "Stamford Bridge e King’s Road",
+      "stops": [
+        {
+          "stopId": "stamford-bridge",
+          "stopOrder": 1,
+          "stopName": "Stamford Bridge Stadium Tour and Museum",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "kings-road",
+          "stopOrder": 2,
+          "stopName": "King’s Road",
+          "audioId": "T9-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T9-P01.mp3",
+          "expectedEn": "audio/en/T9-P01_en.mp3",
+          "mapped": false,
+          "note": "O texto trata principalmente da King's Road e menciona Stamford Bridge; associado à parada pelo conteúdo, não pela posição."
+        }
+      ]
+    },
+    {
+      "tourId": "london-10-battersea",
+      "tourOrder": 10,
+      "tourTitle": "Battersea Power Station e Battersea Park",
+      "stops": [
+        {
+          "stopId": "power-station",
+          "stopOrder": 1,
+          "stopName": "Battersea Power Station — exterior e Turbine Hall",
+          "audioId": "T10-P01",
+          "pt": null,
+          "en": null,
+          "expectedPt": "audio/pt/T10-P01.mp3",
+          "expectedEn": "audio/en/T10-P01_en.mp3",
+          "mapped": false,
+          "note": "Narração da usina que também menciona a atração Lift 109."
+        },
+        {
+          "stopId": "chimney-lift",
+          "stopOrder": 2,
+          "stopName": "The Chimney Lift / Lift 109",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        },
+        {
+          "stopId": "battersea-park",
+          "stopOrder": 3,
+          "stopName": "Thames Path e Battersea Park",
+          "audioId": null,
+          "pt": null,
+          "en": null,
+          "expectedPt": null,
+          "expectedEn": null,
+          "mapped": false
+        }
+      ]
+    }
+  ],
+  "unmappedAudioIds": [
+    {
+      "audioId": "T5-P05",
+      "reason": "A narração é sobre o Royal Observatory/Prime Meridian, mas essa parada não aparece na lista atual de stop.id fornecida."
+    }
+  ],
+  "unmappedStops": [
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "start",
+      "stopOrder": 1,
+      "stopName": "Aldgate East Underground Station",
+      "audioId": "T1-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P01.mp3) ou public/audio/en/ (T1-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "spitalfields-market",
+      "stopOrder": 2,
+      "stopName": "Old Spitalfields Market",
+      "audioId": "T1-P02",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P02.mp3) ou public/audio/en/ (T1-P02_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "christ-church",
+      "stopOrder": 3,
+      "stopName": "Christ Church Spitalfields",
+      "audioId": "T1-P03",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P03.mp3) ou public/audio/en/ (T1-P03_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "fournier-street",
+      "stopOrder": 4,
+      "stopName": "Fournier Street",
+      "audioId": "T1-P04",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P04.mp3) ou public/audio/en/ (T1-P04_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "jamme-masjid",
+      "stopOrder": 5,
+      "stopName": "Brick Lane Jamme Masjid",
+      "audioId": "T1-P05",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P05.mp3) ou public/audio/en/ (T1-P05_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "brick-lane",
+      "stopOrder": 6,
+      "stopName": "Brick Lane — trecho sul",
+      "audioId": "T1-P06",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P06.mp3) ou public/audio/en/ (T1-P06_en.mp3)."
+    },
+    {
+      "tourId": "london-01-east-end",
+      "tourOrder": 1,
+      "stopId": "whitechapel-gallery",
+      "stopOrder": 7,
+      "stopName": "Whitechapel Gallery",
+      "audioId": "T1-P07",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T1-P07.mp3) ou public/audio/en/ (T1-P07_en.mp3)."
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "tourOrder": 2,
+      "stopId": "emirates",
+      "stopOrder": 1,
+      "stopName": "Emirates Stadium",
+      "audioId": "T2-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T2-P01.mp3) ou public/audio/en/ (T2-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "tourOrder": 2,
+      "stopId": "highbury-square",
+      "stopOrder": 2,
+      "stopName": "Highbury Square — antigo estádio",
+      "audioId": "T2-P02",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T2-P02.mp3) ou public/audio/en/ (T2-P02_en.mp3)."
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "tourOrder": 2,
+      "stopId": "highbury-fields",
+      "stopOrder": 3,
+      "stopName": "Highbury Fields",
+      "audioId": "T2-P03",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T2-P03.mp3) ou public/audio/en/ (T2-P03_en.mp3)."
+    },
+    {
+      "tourId": "london-02-arsenal-islington",
+      "tourOrder": 2,
+      "stopId": "upper-street",
+      "stopOrder": 4,
+      "stopName": "Upper Street, Islington",
+      "audioId": "T2-P04",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T2-P04.mp3) ou public/audio/en/ (T2-P04_en.mp3)."
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "stopId": "st-pauls",
+      "stopOrder": 1,
+      "stopName": "St Paul’s Cathedral — exterior",
+      "audioId": "T3-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T3-P01.mp3) ou public/audio/en/ (T3-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "stopId": "guildhall",
+      "stopOrder": 2,
+      "stopName": "Guildhall Yard e anfiteatro romano",
+      "audioId": "T3-P02",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T3-P02.mp3) ou public/audio/en/ (T3-P02_en.mp3)."
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "stopId": "royal-exchange",
+      "stopOrder": 3,
+      "stopName": "Royal Exchange e Bank",
+      "audioId": "T3-P03",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T3-P03.mp3) ou public/audio/en/ (T3-P03_en.mp3)."
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "stopId": "leadenhall",
+      "stopOrder": 4,
+      "stopName": "Leadenhall Market",
+      "audioId": "T3-P04",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T3-P04.mp3) ou public/audio/en/ (T3-P04_en.mp3)."
+    },
+    {
+      "tourId": "london-03-city-rome-fire",
+      "tourOrder": 3,
+      "stopId": "monument",
+      "stopOrder": 5,
+      "stopName": "Monument to the Great Fire",
+      "audioId": "T3-P05",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T3-P05.mp3) ou public/audio/en/ (T3-P05_en.mp3)."
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "tourOrder": 4,
+      "stopId": "baker-station",
+      "stopOrder": 1,
+      "stopName": "Baker Street Station e estátua de Sherlock Holmes",
+      "audioId": "T4-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T4-P01.mp3) ou public/audio/en/ (T4-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "tourOrder": 4,
+      "stopId": "holmes-museum",
+      "stopOrder": 2,
+      "stopName": "Sherlock Holmes Museum / endereço literário 221B",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "tourOrder": 4,
+      "stopId": "marylebone-high-street",
+      "stopOrder": 3,
+      "stopName": "Marylebone High Street",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-04-baker-marylebone",
+      "tourOrder": 4,
+      "stopId": "manchester-square",
+      "stopOrder": 4,
+      "stopName": "Manchester Square — extensão opcional",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "tourOrder": 5,
+      "stopId": "cutty-sark",
+      "stopOrder": 1,
+      "stopName": "Cutty Sark",
+      "audioId": "T5-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T5-P01.mp3) ou public/audio/en/ (T5-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "tourOrder": 5,
+      "stopId": "old-royal-naval-college",
+      "stopOrder": 2,
+      "stopName": "Old Royal Naval College — exterior",
+      "audioId": "T5-P02",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T5-P02.mp3) ou public/audio/en/ (T5-P02_en.mp3)."
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "tourOrder": 5,
+      "stopId": "queens-house",
+      "stopOrder": 3,
+      "stopName": "Queen’s House",
+      "audioId": "T5-P03",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T5-P03.mp3) ou public/audio/en/ (T5-P03_en.mp3)."
+    },
+    {
+      "tourId": "london-05-greenwich",
+      "tourOrder": 5,
+      "stopId": "maritime-museum",
+      "stopOrder": 4,
+      "stopName": "National Maritime Museum",
+      "audioId": "T5-P04",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T5-P04.mp3) ou public/audio/en/ (T5-P04_en.mp3)."
+    },
+    {
+      "tourId": "london-06-barts-charterhouse",
+      "tourOrder": 6,
+      "stopId": "barts",
+      "stopOrder": 1,
+      "stopName": "Barts North Wing e Great Hall",
+      "audioId": "T6-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T6-P01.mp3) ou public/audio/en/ (T6-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-06-barts-charterhouse",
+      "tourOrder": 6,
+      "stopId": "charterhouse",
+      "stopOrder": 2,
+      "stopName": "Charterhouse Square e museu",
+      "audioId": "T6-P02",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T6-P02.mp3) ou public/audio/en/ (T6-P02_en.mp3)."
+    },
+    {
+      "tourId": "london-06-barts-charterhouse",
+      "tourOrder": 6,
+      "stopId": "smithfield",
+      "stopOrder": 3,
+      "stopName": "Smithfield Market e praça",
+      "audioId": "T6-P03",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T6-P03.mp3) ou public/audio/en/ (T6-P03_en.mp3)."
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "stopId": "great-court",
+      "stopOrder": 1,
+      "stopName": "Great Court",
+      "audioId": "T7-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T7-P01.mp3) ou public/audio/en/ (T7-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "stopId": "rosetta",
+      "stopOrder": 2,
+      "stopName": "Pedra de Roseta — Room 4",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "stopId": "parthenon",
+      "stopOrder": 3,
+      "stopName": "Esculturas do Partenon",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "stopId": "sutton-hoo",
+      "stopOrder": 4,
+      "stopName": "Sutton Hoo — Room 41",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-07-british-museum",
+      "tourOrder": 7,
+      "stopId": "lewis-chessmen",
+      "stopOrder": 5,
+      "stopName": "Lewis Chessmen — Room 40",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-08-temple-fleet-street",
+      "tourOrder": 8,
+      "stopId": "temple-church",
+      "stopOrder": 1,
+      "stopName": "Temple Church",
+      "audioId": "T8-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T8-P01.mp3) ou public/audio/en/ (T8-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-08-temple-fleet-street",
+      "tourOrder": 8,
+      "stopId": "inner-temple",
+      "stopOrder": 2,
+      "stopName": "Inner Temple e jardins (acesso sujeito a portões)",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-08-temple-fleet-street",
+      "tourOrder": 8,
+      "stopId": "fleet-street",
+      "stopOrder": 3,
+      "stopName": "Fleet Street e Inner Temple Gatehouse",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-09-chelsea-stamford-bridge",
+      "tourOrder": 9,
+      "stopId": "stamford-bridge",
+      "stopOrder": 1,
+      "stopName": "Stamford Bridge Stadium Tour and Museum",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-09-chelsea-stamford-bridge",
+      "tourOrder": 9,
+      "stopId": "kings-road",
+      "stopOrder": 2,
+      "stopName": "King’s Road",
+      "audioId": "T9-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T9-P01.mp3) ou public/audio/en/ (T9-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-10-battersea",
+      "tourOrder": 10,
+      "stopId": "power-station",
+      "stopOrder": 1,
+      "stopName": "Battersea Power Station — exterior e Turbine Hall",
+      "audioId": "T10-P01",
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Arquivo(s) MP3 não encontrado(s) em public/audio/pt/ (T10-P01.mp3) ou public/audio/en/ (T10-P01_en.mp3)."
+    },
+    {
+      "tourId": "london-10-battersea",
+      "tourOrder": 10,
+      "stopId": "chimney-lift",
+      "stopOrder": 2,
+      "stopName": "The Chimney Lift / Lift 109",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    },
+    {
+      "tourId": "london-10-battersea",
+      "tourOrder": 10,
+      "stopId": "battersea-park",
+      "stopOrder": 3,
+      "stopName": "Thames Path e Battersea Park",
+      "audioId": null,
+      "missingLanguages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "reason": "Parada sem audioId correspondente no mapeamento de referência (fallback em texto ativo)."
+    }
+  ]
+}

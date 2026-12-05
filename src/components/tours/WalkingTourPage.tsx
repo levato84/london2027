@@ -1,7 +1,9 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type {
   AudioIndexEntry,
   AudioIndexManifest,
+  AudioMapManifest,
+  AudioMapStopEntry,
   TourRecord,
   TourStopRecord,
 } from "../../data/types";
@@ -10,6 +12,14 @@ import { StatusBadge } from "../ui/StatusBadge";
 import { BusIllustration, PhoneBoxIllustration, PostalStamp } from "../vintage/VintageDecor";
 
 const TOUR_PROGRESS_KEY = "ml_2027_tour_progress_v1";
+
+const BASE_URL = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+function resolvePublicUrl(relativePath: string): string {
+  return `${BASE_URL}${relativePath.replace(/^\/+/, "")}`;
+}
 
 function formatDurationSeconds(seconds: number | null | undefined): string {
   if (seconds === null || seconds === undefined || Number.isNaN(seconds)) return "—";
@@ -151,34 +161,70 @@ export function WalkingTourPage({
   );
   const [sourcesHighlighted, setSourcesHighlighted] = useState(false);
 
-  // Speech synthesis state (fallback / text narration)
+  // Language & text-to-speech fallback state
   const [speechLang, setSpeechLang] = useState<"pt-BR" | "en-GB">("pt-BR");
   const [speechState, setSpeechState] = useState<"idle" | "speaking" | "paused">("idle");
   const [speechSupported] = useState(
     () => typeof window !== "undefined" && "speechSynthesis" in window,
   );
 
-  // Pre-generated Kokoro WAV manifest & player state
+  // Audio map (/audio/audio-map.json) + pre-generated WAV index (/audio/tours/audio-index.json)
+  const [audioMap, setAudioMap] = useState<AudioMapManifest | null>(null);
   const [audioManifest, setAudioManifest] = useState<AudioIndexManifest | null>(null);
-  const [wavState, setWavState] = useState<"idle" | "playing" | "paused">("idle");
-  const [brokenWavKeys, setBrokenWavKeys] = useState<Record<string, boolean>>({});
+  const [audioFileState, setAudioFileState] = useState<"idle" | "playing" | "paused">("idle");
+  const [checkedMp3Status, setCheckedMp3Status] = useState<
+    Record<string, "available" | "missing">
+  >({});
+  const [failedAudioUrls, setFailedAudioUrls] = useState<Record<string, boolean>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const sourcesRef = useRef<HTMLDivElement | null>(null);
   const cardTopRef = useRef<HTMLElement | null>(null);
 
+  const stopAllAudio = useCallback(() => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+    }
+    setAudioFileState("idle");
+    if (speechSupported) {
+      window.speechSynthesis.cancel();
+    }
+    setSpeechState("idle");
+  }, [speechSupported]);
+
   useEffect(() => {
     let cancelled = false;
-    fetch("/audio/tours/audio-index.json", { cache: "no-cache" })
-      .then((res) => (res.ok ? (res.json() as Promise<AudioIndexManifest>) : null))
+    fetch(resolvePublicUrl("audio/audio-map.json"), { cache: "no-cache" })
+      .then((res) => {
+        const contentType = res.headers.get("content-type")?.toLowerCase() ?? "";
+        if (!res.ok || !contentType.includes("json")) return null;
+        return res.json() as Promise<AudioMapManifest>;
+      })
+      .then((data) => {
+        if (!cancelled && data && Array.isArray(data.tours)) {
+          setAudioMap(data);
+        }
+      })
+      .catch(() => {
+        // Fallback para narração em texto caso audio-map.json não carregue
+      });
+
+    fetch(resolvePublicUrl("audio/tours/audio-index.json"), { cache: "no-cache" })
+      .then((res) => {
+        const contentType = res.headers.get("content-type")?.toLowerCase() ?? "";
+        if (!res.ok || !contentType.includes("json")) return null;
+        return res.json() as Promise<AudioIndexManifest>;
+      })
       .then((data) => {
         if (!cancelled && data && typeof data === "object" && data.items) {
           setAudioManifest(data);
         }
       })
       .catch(() => {
-        // Sem índice de áudio pré-gerado disponível; segue com leitura em texto
+        // Sem índice WAV disponível; segue com MP3 ou leitura em texto
       });
+
     return () => {
       cancelled = true;
     };
@@ -196,29 +242,13 @@ export function WalkingTourPage({
   useEffect(() => {
     setSelectedStop(0);
     setMobileView("map");
-    if (audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-    }
-    setWavState("idle");
-    if (speechSupported) {
-      window.speechSynthesis.cancel();
-    }
-    setSpeechState("idle");
-  }, [tour.id, speechSupported]);
+    stopAllAudio();
+  }, [tour.id, stopAllAudio]);
 
-  // Stop audio when switching stop or unmounting
+  // Stop audio when switching stop or language
   useEffect(() => {
-    if (audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-    }
-    setWavState("idle");
-    if (speechSupported) {
-      window.speechSynthesis.cancel();
-    }
-    setSpeechState("idle");
-  }, [selectedStop, speechSupported]);
+    stopAllAudio();
+  }, [selectedStop, speechLang, stopAllAudio]);
 
   useEffect(() => {
     return () => {
@@ -232,18 +262,116 @@ export function WalkingTourPage({
   const nextStopObj =
     selectedStop < tour.stops.length - 1 ? tour.stops[selectedStop + 1] : null;
 
+  const audioMapLookup = useMemo(() => {
+    const map = new Map<string, AudioMapStopEntry>();
+    if (!audioMap) return map;
+    for (const t of audioMap.tours) {
+      for (const s of t.stops) {
+        map.set(`${t.tourId}::${s.stopId}`, s);
+      }
+    }
+    return map;
+  }, [audioMap]);
+
   const stopAudioKey = `${tour.id}::${stop.id}`;
+  const mapStopEntry = audioMapLookup.get(stopAudioKey) ?? null;
+  const langKey = speechLang === "en-GB" ? "en" : "pt";
+  const mappedMp3Path = mapStopEntry ? mapStopEntry[langKey] : null;
+  const expectedMp3Path =
+    mappedMp3Path ??
+    (mapStopEntry?.audioId
+      ? langKey === "en"
+        ? mapStopEntry.expectedEn
+        : mapStopEntry.expectedPt
+      : null);
+
+  // Check if expected MP3 path actually exists when audio-map.json recorded null
+  useEffect(() => {
+    if (mappedMp3Path || !expectedMp3Path || checkedMp3Status[expectedMp3Path]) return;
+
+    let cancelled = false;
+    const url = resolvePublicUrl(expectedMp3Path);
+    fetch(url, { method: "HEAD", cache: "no-cache" })
+      .then((res) => {
+        const contentType = res.headers.get("content-type")?.toLowerCase() ?? "";
+        const isAudio =
+          res.ok &&
+          (contentType.startsWith("audio/") || contentType === "application/octet-stream");
+        if (!cancelled) {
+          setCheckedMp3Status((prev) => ({
+            ...prev,
+            [expectedMp3Path]: isAudio ? "available" : "missing",
+          }));
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setCheckedMp3Status((prev) => ({
+            ...prev,
+            [expectedMp3Path]: "missing",
+          }));
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [mappedMp3Path, expectedMp3Path, checkedMp3Status]);
+
+  const activeMp3RelativePath = useMemo(() => {
+    if (mappedMp3Path && !failedAudioUrls[resolvePublicUrl(mappedMp3Path)]) {
+      return mappedMp3Path;
+    }
+    if (
+      expectedMp3Path &&
+      checkedMp3Status[expectedMp3Path] === "available" &&
+      !failedAudioUrls[resolvePublicUrl(expectedMp3Path)]
+    ) {
+      return expectedMp3Path;
+    }
+    return null;
+  }, [mappedMp3Path, expectedMp3Path, checkedMp3Status, failedAudioUrls]);
+
   const wavEntry: AudioIndexEntry | null = useMemo(() => {
+    if (speechLang !== "pt-BR") return null;
     const entry = audioManifest?.items?.[stopAudioKey];
     if (!entry) return null;
     if (entry.status !== "generated" && entry.status !== "skipped_unchanged") return null;
-    if (!entry.relative_url || brokenWavKeys[stopAudioKey]) return null;
+    if (!entry.relative_url || failedAudioUrls[resolvePublicUrl(entry.relative_url)]) return null;
     return entry;
-  }, [audioManifest, brokenWavKeys, stopAudioKey]);
+  }, [speechLang, audioManifest, failedAudioUrls, stopAudioKey]);
 
-  const expectedWavFilename = `tour-${String(tour.order).padStart(2, "0")}-stop-${String(
-    selectedStop + 1,
-  ).padStart(2, "0")}.wav`;
+  const activeAudioSrc = activeMp3RelativePath
+    ? resolvePublicUrl(activeMp3RelativePath)
+    : wavEntry
+    ? resolvePublicUrl(wavEntry.relative_url)
+    : null;
+
+  const mp3MissingOrFailedMessage = useMemo(() => {
+    if (activeMp3RelativePath) return null;
+    const langLabel = speechLang === "en-GB" ? "inglês (en-GB)" : "português (pt-BR)";
+    if (mapStopEntry && !mapStopEntry.audioId) {
+      return `Esta parada não possui áudio MP3 mapeado em ${langLabel} (sem arquivo correspondente no audio-map.json). Mantendo a narração por texto como alternativa.`;
+    }
+    if (expectedMp3Path && failedAudioUrls[resolvePublicUrl(expectedMp3Path)]) {
+      return `Não foi possível carregar o arquivo MP3 em ${langLabel} (${resolvePublicUrl(
+        expectedMp3Path,
+      )}). Mantendo a narração por texto como alternativa.`;
+    }
+    if (expectedMp3Path && checkedMp3Status[expectedMp3Path] === "missing") {
+      return `Arquivo MP3 em ${langLabel} (${resolvePublicUrl(
+        expectedMp3Path,
+      )}) não encontrado no projeto. Mantendo a narração por texto como alternativa.`;
+    }
+    return null;
+  }, [
+    activeMp3RelativePath,
+    speechLang,
+    mapStopEntry,
+    expectedMp3Path,
+    failedAudioUrls,
+    checkedMp3Status,
+  ]);
 
   const completedSet = useMemo(
     () => new Set(completedByTour[tour.id] ?? []),
@@ -295,46 +423,22 @@ export function WalkingTourPage({
     setSpeechState("idle");
   };
 
-  const handleWavToggle = () => {
-    const audioEl = audioRef.current;
-    if (!wavEntry || !audioEl) return;
-
-    // Pausa leitura em texto se estiver ativa
-    handleStopSpeech();
-
-    if (wavState === "playing") {
-      audioEl.pause();
-      setWavState("paused");
-      return;
-    }
-
-    audioEl
-      .play()
-      .then(() => {
-        setWavState("playing");
-      })
-      .catch(() => {
-        setBrokenWavKeys((prev) => ({ ...prev, [stopAudioKey]: true }));
-        setWavState("idle");
-      });
-  };
-
-  const handleStopWav = () => {
+  const handleStopAudioFile = () => {
     const audioEl = audioRef.current;
     if (!audioEl) return;
     audioEl.pause();
     audioEl.currentTime = 0;
-    setWavState("idle");
+    setAudioFileState("idle");
   };
 
   const handleSpeakToggle = () => {
     if (!speechSupported) return;
     const synth = window.speechSynthesis;
 
-    // Pausa áudio WAV se estiver tocando
+    // Pausa arquivo de áudio se estiver tocando
     if (audioRef.current && !audioRef.current.paused) {
       audioRef.current.pause();
-      setWavState("paused");
+      setAudioFileState("paused");
     }
 
     if (speechState === "speaking") {
@@ -368,6 +472,32 @@ export function WalkingTourPage({
 
     setSpeechState("speaking");
     synth.speak(utterance);
+  };
+
+  const handleMainNarrationToggle = () => {
+    const audioEl = audioRef.current;
+    if (activeAudioSrc && audioEl) {
+      handleStopSpeech();
+
+      if (audioFileState === "playing") {
+        audioEl.pause();
+        setAudioFileState("paused");
+        return;
+      }
+
+      audioEl
+        .play()
+        .then(() => {
+          setAudioFileState("playing");
+        })
+        .catch(() => {
+          setFailedAudioUrls((prev) => ({ ...prev, [activeAudioSrc]: true }));
+          setAudioFileState("idle");
+        });
+      return;
+    }
+
+    handleSpeakToggle();
   };
 
   const scrollToSources = () => {
@@ -796,67 +926,68 @@ export function WalkingTourPage({
                   </span>
                 </button>
 
-                {wavEntry && (
-                  <button
-                    type="button"
-                    onClick={handleWavToggle}
-                    className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg border px-4 py-2 text-xs font-semibold transition ${
-                      wavState === "playing"
-                        ? "border-[#B53D3E] bg-[#B53D3E] text-white"
-                        : wavState === "paused"
-                        ? "border-[#183E47] bg-[#F2C84B]/50 text-[#122F36]"
-                        : "border-[#183E47] bg-[#183E47] text-[#FAF6EA] hover:bg-[#122F36]"
-                    }`}
-                  >
-                    <span aria-hidden="true">🎧</span>
-                    <span>
-                      {wavState === "playing"
-                        ? "Pausar áudio WAV"
-                        : wavState === "paused"
-                        ? "Retomar áudio WAV"
-                        : "Ouvir áudio WAV"}
-                    </span>
-                    {wavEntry.duration_seconds !== null && (
-                      <span className="opacity-85 tabular-nums">
-                        ({formatDurationSeconds(wavEntry.duration_seconds)})
-                      </span>
-                    )}
-                  </button>
-                )}
-
-                {wavState !== "idle" && (
-                  <button
-                    type="button"
-                    onClick={handleStopWav}
-                    className="inline-flex min-h-[44px] items-center rounded-lg border border-[#183E47]/30 bg-[#FAF6EA] px-3 py-2 text-xs font-semibold text-[#183E47] hover:bg-[#EAE0C8]"
-                  >
-                    Parar WAV
-                  </button>
-                )}
-
                 <button
                   type="button"
-                  onClick={handleSpeakToggle}
-                  disabled={!speechSupported}
+                  onClick={handleMainNarrationToggle}
+                  disabled={!activeAudioSrc && !speechSupported}
                   className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg border px-4 py-2 text-xs font-semibold transition disabled:opacity-50 ${
-                    speechState === "speaking"
+                    (activeAudioSrc ? audioFileState === "playing" : speechState === "speaking")
                       ? "border-[#B53D3E] bg-[#B53D3E] text-white"
-                      : speechState === "paused"
+                      : (activeAudioSrc ? audioFileState === "paused" : speechState === "paused")
                       ? "border-[#183E47] bg-[#F2C84B]/50 text-[#122F36]"
+                      : activeAudioSrc
+                      ? "border-[#183E47] bg-[#183E47] text-[#FAF6EA] hover:bg-[#122F36]"
                       : "border-[#183E47]/35 bg-[#F5EEDC] text-[#183E47] hover:bg-[#EAE0C8]"
                   }`}
                 >
-                  <span aria-hidden="true">🔊</span>
+                  <span aria-hidden="true">{activeAudioSrc ? "🎧" : "🔊"}</span>
                   <span>
-                    {speechState === "speaking"
-                      ? "Pausar leitura"
+                    {activeAudioSrc
+                      ? audioFileState === "playing"
+                        ? "Pausar narração"
+                        : audioFileState === "paused"
+                        ? "Retomar narração"
+                        : "Ouvir narração"
+                      : speechState === "speaking"
+                      ? "Pausar narração"
                       : speechState === "paused"
-                      ? "Retomar leitura"
-                      : wavEntry
-                      ? "Ouvir por leitura de texto"
-                      : "Ouvir narração (texto)"}
+                      ? "Retomar narração"
+                      : "Ouvir narração"}
                   </span>
                 </button>
+
+                {audioFileState !== "idle" && (
+                  <button
+                    type="button"
+                    onClick={handleStopAudioFile}
+                    className="inline-flex min-h-[44px] items-center rounded-lg border border-[#183E47]/30 bg-[#FAF6EA] px-3 py-2 text-xs font-semibold text-[#183E47] hover:bg-[#EAE0C8]"
+                  >
+                    Parar áudio
+                  </button>
+                )}
+
+                {activeAudioSrc && speechSupported && (
+                  <button
+                    type="button"
+                    onClick={handleSpeakToggle}
+                    className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg border px-3.5 py-2 text-xs font-semibold transition ${
+                      speechState === "speaking"
+                        ? "border-[#B53D3E] bg-[#B53D3E] text-white"
+                        : speechState === "paused"
+                        ? "border-[#183E47] bg-[#F2C84B]/50 text-[#122F36]"
+                        : "border-[#183E47]/35 bg-[#FAF6EA] text-[#183E47] hover:bg-[#EAE0C8]"
+                    }`}
+                  >
+                    <span aria-hidden="true">🔊</span>
+                    <span>
+                      {speechState === "speaking"
+                        ? "Pausar texto"
+                        : speechState === "paused"
+                        ? "Retomar texto"
+                        : "Ouvir texto"}
+                    </span>
+                  </button>
+                )}
 
                 {speechState !== "idle" && (
                   <button
@@ -868,23 +999,21 @@ export function WalkingTourPage({
                   </button>
                 )}
 
-                {speechSupported && (
-                  <label className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#183E47]/20 bg-[#FAF6EA] px-2.5 text-[11px] font-semibold text-[#365B64]">
-                    <span>Voz texto:</span>
-                    <select
-                      aria-label="Idioma da síntese de voz"
-                      value={speechLang}
-                      onChange={(e) => {
-                        handleStopSpeech();
-                        setSpeechLang(e.target.value as "pt-BR" | "en-GB");
-                      }}
-                      className="bg-transparent font-bold text-[#183E47]"
-                    >
-                      <option value="pt-BR">PT-BR</option>
-                      <option value="en-GB">EN-GB</option>
-                    </select>
-                  </label>
-                )}
+                <label className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-[#183E47]/20 bg-[#FAF6EA] px-2.5 text-[11px] font-semibold text-[#365B64]">
+                  <span>Idioma:</span>
+                  <select
+                    aria-label="Idioma da narração em áudio"
+                    value={speechLang}
+                    onChange={(e) => {
+                      stopAllAudio();
+                      setSpeechLang(e.target.value as "pt-BR" | "en-GB");
+                    }}
+                    className="bg-transparent font-bold text-[#183E47]"
+                  >
+                    <option value="pt-BR">PT-BR</option>
+                    <option value="en-GB">EN-GB</option>
+                  </select>
+                </label>
 
                 <a
                   href={stop.google_maps_pin}
@@ -917,7 +1046,7 @@ export function WalkingTourPage({
                   </p>
                 </section>
 
-                {/* Narração + player WAV pré-gerado */}
+                {/* Narração + player MP3 / fallback de texto */}
                 <blockquote className="rounded-xl border-l-4 border-[#B53D3E] bg-[#F5EEDC] p-4 sm:p-5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-2">
@@ -937,59 +1066,75 @@ export function WalkingTourPage({
                       </span>
                     </div>
 
-                    {!speechSupported && !wavEntry && (
+                    {!speechSupported && !activeAudioSrc && (
                       <span className="text-[11px] text-[#365B64]">
                         Síntese de voz não suportada neste navegador
                       </span>
                     )}
                   </div>
 
-                  {wavEntry ? (
+                  {activeAudioSrc ? (
                     <div className="mt-3 rounded-lg border border-[#183E47]/20 bg-[#FAF6EA] p-3">
                       <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
                         <div className="flex flex-wrap items-center gap-2 text-[#183E47]">
-                          <strong className="font-semibold">Áudio pré-gerado (Kokoro PT-BR)</strong>
+                          <strong className="font-semibold">
+                            {activeMp3RelativePath
+                              ? `Áudio MP3 (${speechLang})`
+                              : "Áudio pré-gerado (Kokoro PT-BR)"}
+                          </strong>
                           <span className="rounded bg-[#EAE0C8] px-1.5 py-0.5 font-mono text-[10px] text-[#122F36]">
-                            {wavEntry.filename}
+                            {activeMp3RelativePath ?? wavEntry?.filename}
                           </span>
-                          <span className="text-[#365B64]">Voz: {wavEntry.voice}</span>
-                        </div>
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-semibold text-[#122F36] tabular-nums">
-                            Duração real: {formatDurationSeconds(wavEntry.duration_seconds)}
-                          </span>
-                          {wavEntry.needs_review_under_60s && (
-                            <span className="rounded border border-[#B53D3E]/40 bg-[#F2C84B]/45 px-2 py-0.5 text-[10px] font-bold text-[#8E2C2D]">
-                              Revisão sugerida (&lt; 60s)
-                            </span>
+                          {!activeMp3RelativePath && wavEntry && (
+                            <span className="text-[#365B64]">Voz: {wavEntry.voice}</span>
                           )}
                         </div>
+                        {!activeMp3RelativePath && wavEntry && (
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="font-semibold text-[#122F36] tabular-nums">
+                              Duração real: {formatDurationSeconds(wavEntry.duration_seconds)}
+                            </span>
+                            {wavEntry.needs_review_under_60s && (
+                              <span className="rounded border border-[#B53D3E]/40 bg-[#F2C84B]/45 px-2 py-0.5 text-[10px] font-bold text-[#8E2C2D]">
+                                Revisão sugerida (&lt; 60s)
+                              </span>
+                            )}
+                          </div>
+                        )}
                       </div>
                       <audio
                         ref={audioRef}
                         controls
                         preload="metadata"
-                        src={`/${wavEntry.relative_url}`}
+                        src={activeAudioSrc}
                         onPlay={() => {
                           handleStopSpeech();
-                          setWavState("playing");
+                          setAudioFileState("playing");
                         }}
-                        onPause={() => setWavState("paused")}
-                        onEnded={() => setWavState("idle")}
+                        onPause={() => setAudioFileState("paused")}
+                        onEnded={() => setAudioFileState("idle")}
                         onError={() => {
-                          setBrokenWavKeys((prev) => ({ ...prev, [stopAudioKey]: true }));
-                          setWavState("idle");
+                          setFailedAudioUrls((prev) => ({ ...prev, [activeAudioSrc]: true }));
+                          setAudioFileState("idle");
                         }}
                         className="h-10 w-full"
                       >
-                        Seu navegador não suporta reprodução de áudio WAV.
+                        Seu navegador não suporta reprodução de áudio.
                       </audio>
                     </div>
                   ) : (
-                    <p className="mt-2.5 rounded-lg border border-dashed border-[#183E47]/25 bg-[#FAF6EA]/80 px-3 py-2 text-[11px] font-light text-[#365B64]">
-                      Áudio WAV ({expectedWavFilename}) ainda não gerado localmente — use{" "}
-                      <strong className="font-semibold text-[#183E47]">Ouvir narração (texto)</strong> acima para
-                      reproduzir a locução pelo navegador.
+                    <p
+                      role="status"
+                      className="mt-2.5 rounded-lg border border-dashed border-[#B53D3E]/35 bg-[#FAF6EA]/90 px-3 py-2 text-[11px] font-normal text-[#365B64]"
+                    >
+                      {mp3MissingOrFailedMessage ??
+                        "Nenhum arquivo MP3 disponível para esta parada no idioma selecionado. Mantendo a narração por texto como alternativa."}
+                    </p>
+                  )}
+
+                  {mapStopEntry?.note && (
+                    <p className="mt-2 text-[11px] font-light text-[#365B64]">
+                      Nota do mapeamento de áudio: {mapStopEntry.note}
                     </p>
                   )}
 
